@@ -1,0 +1,107 @@
+Format: 1.8
+Date: Thu, 23 Oct 2014 12:00:00 +0000
+Source: wikilist
+Binary: wikilist
+Architecture: source all
+Version: 0.5.0-0ubuntu9
+Distribution: unstable
+Urgency: low
+Maintainer: Geoffrey De Belie <computergeoffrey@zoho.com>
+Changed-By: Geoffrey De Belie <computergeoffrey@zoho.com>
+Description: 
+ wikilist   - WikiList
+Changes: 
+ wikilist (0.5.0-0ubuntu9) unstable; urgency=low
+ .
+   * Fixes for WhatLinksHere
+   * Fix: don't initiate MakeList() when there is no input
+   * Fix: filter namespaces didn't work
+   * Fix: some parts aren't translated
+   * Fix: accents didn't work
+   * Fix to support more than 500 items in list
+   * Fix: save doesn't work
+   * Fix: allow to include http:// in search queries when using asterisks
+   * Fix: when unselecting deduplicate, sort also gets disabled
+   * Fix: no native build for Debian
+   * Fix: localisation for Wikipedia namespace in Preferences window
+   * Fix: tray icon prevents WikiList from closing
+   * Fix: forward slash not supported in LinkSearch queries
+   * Fix: tips do not change when language is switched
+   * Fix: crash on built-in sort algorithm when pressing tab
+   * Fix: crash caused by calling wrong form for de-duplication
+   * Fix: segmentation fault on close
+   * Fix: last item has a separator (deduplicate, make list)
+   * Fix: 301 Moved Permanently is now supported when adding projects
+   * Fix: don't add websites which have their API disabled
+   * Fix: last item in Perl deduplicate mode is double
+   * Fix: never count more items than input lines
+   * Fix: make counter more reliable with custom line separators
+   * Fix: support newline and tab separator properly for separator and parse options
+   * Fix: namespace tip now disappears when disabling tips
+   * Fix: prevent crash when domain name does not exist
+   * Fix: prevent WikiList from crashing at startup when there is no settings file
+   * Added support for many Wikipedias when using LinkSearch
+   * Added support for many Wikipedias when using WhatLinksHere
+   * Added support for ZEUS mode on nlwiki
+   * Added support for FTP and HTTPS queries when using LinkSearch
+   * Added support for HTTPS wikis
+   * Added support for redirect from HTTP to HTTPS wikis
+   * Added support for wikis which are hosted in the wiki directory
+   * Added option to choose which language version to use with built-in LinkSearch
+   * Added question to set the project language for built-in LinkSearch when changing languages
+   * Added experimental support for RTL languages as input when using WhatLinksHere
+   * Added menu bar and about window
+   * Added double click on output for save
+   * Added error message for invalid query
+   * Added support to remember some settings like the selected UI language
+   * Added exclude keywords (you can use the delete and enter/return keys on your keyboard)
+   * Added debug mode (CTRL+D) with dynamic resize and API output
+   * Added option to use asterisks for output lists
+   * Added progress bar
+   * Added support for XDG Base Directory Specification
+   * Added paste special for CSV files and quicker parsing
+   * Added tips to guide the beginning user. You can disable these tips.
+   * Added optional tray icon with language selection
+   * Added de-duplication mode which does not require sort (depends on Perl, fallback mode with sort is still implemented)
+   * Added button to restore default settings
+   * Added authors to about window
+   * Added option to remember debug information between restarts
+   * Added option to hide sidebar
+   * Added option to change project from the sidebar
+   * Added option to add project from the sidebar (use Enter or Return)
+   * Added shortcut (Shift+Delete) to remove project from the sidebar
+   * Added shortcut CTRL+Q to exit
+   * Added shortcut CTRL+N to clear list
+   * Added shortcut F12 to open Preferences
+   * Added shortcut CTRL+P to open the parsing options
+   * Added shortcut CTRL+H to open the replacement options
+   * Added search limit option (by default 7500 items)
+   * Added option to clear or save debug logs
+   * Added replacement table in preferences, remembers between sessions
+   * Added automated tests
+   * Added language recognision based on $LANG environment variable
+   * Change: Custom projects are remembered on next launch
+   * Change: About window now uses tabstrip
+   * Change: Preferences are now in an iconpanel
+   * Change: You can now resize the main window - the contents will adjust to the width and height
+   * Change: Exclude te beoordelen/te verwijderen/MediaWiki:
+   * Change: Code cleanup / restructure
+   * Change: Performance improvements
+   * Change: don't call Preferences window at startup
+   * Change: prevent MakeList from being executed at startup
+   * Change: prevent Deduplicate from being executed at startup if enabled
+   * Change: translated code comments and code to English
+   * Change: copyright notice updated
+   * Change: specific Ubuntu package
+Checksums-Sha1: 
+ b71dfdb557aecfd5566836595888dbff86638a32 1446 wikilist_0.5.0-0ubuntu9.dsc
+ 4d2f30ad1650f5b1a0aec60f907e643400789cd4 3350 wikilist_0.5.0-0ubuntu9.diff.gz
+ da3de245db1fd675cdac3d0375fe2b6c63243af2 209100 wikilist_0.5.0-0ubuntu9_all.deb
+Checksums-Sha256: 
+ 03ced3c3901f6eebbb3eb46e051a939a16e67e4d3e58301a3bf8157f2e3a75af 1446 wikilist_0.5.0-0ubuntu9.dsc
+ 1520274eb00d53100c430df2f5f370f0a98d69f2c546eded54a612a9d1b0d737 3350 wikilist_0.5.0-0ubuntu9.diff.gz
+ 49cf70247792940a40aa8a1b5ce38e089d4058d1ad907334fe78ef05ee46f8b9 209100 wikilist_0.5.0-0ubuntu9_all.deb
+Files: 
+ b94cbe359a0f80dbca133eb2dd4b03ce 1446 contrib/editors optional wikilist_0.5.0-0ubuntu9.dsc
+ 72d9174e9e0107730dc86d7e155b8e21 3350 contrib/editors optional wikilist_0.5.0-0ubuntu9.diff.gz
+ 68f59ca1596612d758e06f4c1f69f445 209100 contrib/editors optional wikilist_0.5.0-0ubuntu9_all.deb

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VTM - Het weer</title>
+</head>
+<body>
+<style>
+video#backgroundvid { 
+	position: fixed; right: 0; bottom: 0;
+	min-width: 100%; min-height: 100%;
+	width: auto; height: auto; z-index: -100;
+	background: url(polina.jpg) no-repeat;
+	background-size: cover; 
+}
+</style>
+<script>
+
+function reqListener () {
+	var htmlText = this.responseText;
+	var locationOfMp4 = htmlText.indexOf("mp4");
+	var locationOfHttp = htmlText.indexOf("http", locationOfMp4-200);
+	//var videoSource = document.getElementById("source");
+	//videoSource.src = htmlText.substring(locationOfHttp, locationOfMp4 + 3);
+	videoURL = htmlText.substring(locationOfHttp, locationOfMp4 + 3);
+	//var backgroundvid = document.getElementById("backgroundvid");
+	//backgroundvid.play();
+	
+	
+	var video = document.createElement("video");
+	video.autoPlay = true;
+	video.id = "backgroundvid";
+	
+	var sourceMP4 = document.createElement("source"); 
+	sourceMP4.type = "video/mp4";
+	sourceMP4.src = videoURL;
+	video.appendChild(sourceMP4);
+	
+	document.getElementById("videocontainer").appendChild(video);
+	video.play();
+}
+
+var url = "http://nieuws.vtm.be/het-weer";
+var oReq = new XMLHttpRequest();
+oReq.addEventListener('load', reqListener);
+oReq.open("get", url, true);
+oReq.send();
+</script>
+
+<div id="videocontainer"/>
+<!--<video controls autoplay id="backgroundvid">
+<source id="source" src="" type='video/mp4'>
+<p>Fallback content to cover incompatibility issues</p>
+</video>-->
+
+</body>
+</html>

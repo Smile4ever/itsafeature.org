@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Microsoft Paint
+GenericName=Image Editor
+Comment=Draw images with MS Paint
+Exec=wine /lib/mspaint/mspaint.exe %U
+Icon=/lib/mspaint/icon_mspaint.png
+Categories=Graphics;2DGraphics;RasterGraphics;
+StartupNotify=true
+MimeType=image/bmp;image/tiff;image/jpeg;image/png;

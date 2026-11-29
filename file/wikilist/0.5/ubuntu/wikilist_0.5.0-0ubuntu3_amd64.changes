@@ -1,0 +1,80 @@
+Format: 1.8
+Date: Fri, 24 Jan 2014 12:00:00 +0000
+Source: wikilist
+Binary: wikilist
+Architecture: source all
+Version: 0.5.0-0ubuntu3
+Distribution: unstable
+Urgency: low
+Maintainer: Geoffrey De Belie <computergeoffrey@zoho.com>
+Changed-By: Geoffrey De Belie <computergeoffrey@zoho.com>
+Description: 
+ wikilist   - WikiList
+Changes: 
+ wikilist (0.5.0-0ubuntu3) unstable; urgency=low
+ .
+   * Fixes for WhatLinksHere
+   * Fix: don't initiate MakeList() when there is no input
+   * Fix: filter namespaces didn't work
+   * Fix: some parts aren't translated
+   * Fix: accents didn't work
+   * Fix to support more than 500 items in list
+   * Fix: save doesn't work
+   * Fix: allow to include http:// in search queries when using asterisks
+   * Fix: when unselecting deduplicate, sort also gets disabled
+   * Fix: no native build for Debian
+   * Fix: localisation for Wikipedia namespace in Preferences window
+   * Fix: tray icon prevents WikiList from closing
+   * Fix: forward slash not supported in LinkSearch queries
+   * Fix: tips do not change when language is switched
+   * Fix: crash on built-in sort algorithm when pressing tab
+   * Fix: crash caused by calling wrong form for de-duplication
+   * Fix: segmentation crash on close
+   * Added support for many Wikipedias when using LinkSearch
+   * Added support for many Wikipedias when using WhatLinksHere
+   * Added support for ZEUS mode on nlwiki
+   * Added support for FTP and HTTPS when using LinkSearch
+   * Added option to choose which language version to use with built-in LinkSearch
+   * Added question to set the project language for built-in LinkSearch when changing languages
+   * Added experimental support for RTL languages as input when using WhatLinksHere
+   * Added menu bar and about window
+   * Added CTRL+Q shortcut to exit, CTRL+N to clear list, F12 to open Preferences
+   * Added double click on output for save
+   * Added error message for invalid query
+   * Added support to remember some settings like the selected UI language
+   * Added exclude keywords (you can use the delete and enter/return keys on your keyboard)
+   * Added debug mode (CTRL+D) with dynamic resize
+   * Added option to use asterisks for output lists
+   * Added help button
+   * Added progress bar
+   * Added support for XDG Base Directory Specification
+   * Added paste special for CSV files and quicker parsing
+   * Added tips to guide the beginning user. You can disable these tips.
+   * Added tray icon
+   * Added deduplication mode which does not require sort
+   * Added button to restore default settings
+   * Added authors to about window
+   * Change: About window now uses tabstrip
+   * Change: Preferences are now in an iconpanel
+   * Change: You can now resize the main window - the contents will adjust to the width and height
+   * Change: Exclude te beoordelen/te verwijderen/MediaWiki:
+   * Change: Code cleanup
+   * Change: Performance improvements
+   * Change: don't call Preferences window at startup
+   * Change: prevent MakeList from being executed at startup
+   * Change: prevent Deduplicate from being executed at startup if enabled
+   * Change: translated code comments and code to English
+   * Change: copyright notice updated
+   * Change: specific Ubuntu package
+Checksums-Sha1: 
+ 9c50a2478c596c800c0aa835ba0db67ff89dc847 1455 wikilist_0.5.0-0ubuntu3.dsc
+ 78eb5aae3c480a87060c615237753e7c178bcb26 2767 wikilist_0.5.0-0ubuntu3.diff.gz
+ f27656e71dd2fbc30461d675693d580cf3eef527 196450 wikilist_0.5.0-0ubuntu3_all.deb
+Checksums-Sha256: 
+ 63e094492e61164c699868f98870c8b50954c58d5607c201daac3d1e20b1373b 1455 wikilist_0.5.0-0ubuntu3.dsc
+ 501ba8aed004449bdf6f28a115f6e5d425cf24684ecac7ec3a3e0111ef19e419 2767 wikilist_0.5.0-0ubuntu3.diff.gz
+ fa4e53d8cbab891c23b430afa23fc2abdc093e42010167c4e32249ef53083eeb 196450 wikilist_0.5.0-0ubuntu3_all.deb
+Files: 
+ b4b935233946ed71cd49ecde5f272bae 1455 contrib/editors optional wikilist_0.5.0-0ubuntu3.dsc
+ 5a5ba6dfbe9cc79c6e2838666f63da17 2767 contrib/editors optional wikilist_0.5.0-0ubuntu3.diff.gz
+ 677801292310b56a69729d7ae266153b 196450 contrib/editors optional wikilist_0.5.0-0ubuntu3_all.deb

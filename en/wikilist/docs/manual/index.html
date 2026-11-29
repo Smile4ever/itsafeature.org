@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - a tool to generate lists for Wikipedia" />
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, Its a feature, computergeoffrey, smile">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList - Manual | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/en/" class="brand-logo">
+					Geoffrey De Belie <small>Passion for technology</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/en/">Home</a></li>
+					<li><a href="/en/wikipedia/">Wikipedia</a></li>
+					<li><a href="/en/media/">In the media</a></li>
+					<li><a href="/en/contact/">Contact</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/en/">Home</a></li>
+					<li><a href="/en/wikipedia/">Wikipedia</a></li>
+					<li><a href="/en/media/">In the media</a></li>
+					<li><a href="/en/contact/">Contact</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Open menu" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Change language"><img src="../../img/language.svg" alt="Change language" width="35" height="35" /></a>
+			</div>
+		</nav>
+
+		<div id="content" class="container doc">
+<h1>WikiList Manual</h1>
+<p class="page-lead">This manual was written for WikiList 0.5. &copy; 2014 Geoffrey De Belie</p>
+
+<h2>Settings</h2>
+Settings are remembered between sessions. See reset defaults in Preferences -> Advanced to restore the default settings. You can also delete the settings file when WikiList is closed. This file is usually located at /home/$USER/.config/wikilist/wikilist.conf. 
+<h3>Language</h3>
+<table>
+<tr>
+<td>Language</td>
+<td>Interface language of WikiList - does not affect searching</td>
+</tr>
+<tr>
+<td>LinkSearch code</td>
+<td>Code of the project, used as a subdomain. Can be empty for custom added projects.</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>Selected project will be searched on with the LinkSearch code</td>
+</tr>
+<tr>
+<td>Add Project</td>
+<td>You can add wiki projects to the list if they use MediaWiki. The text turns red when WikiList is not able to add the project to the list.</td>
+</tr>
+<tr>
+<td>Time-out while adding project</td>
+<td>This setting allows you to make slow MediaWiki sites work.</td>
+</tr>
+</table>
+
+<h3>Keywords</h3>
+Keywords are not remembered between sessions.
+<table>
+<tr>
+<td>Add keyword</td>
+<td>When the added keyword is found in an input line, the complete line 
+is filtered out in the output. If you don't want to remove the whole 
+line, but a part of it, take a look at the replacement section of the 
+manual.</td>
+</tr>
+<tr>
+<td>Remove keyword</td>
+<td>Allow the keyword to appear in the output.</td>
+</tr>
+<tr>
+<td>Keywords are case sensitive</td>
+<td>When checked, keywords strictly match their exact capitalization. If not checked, keywords capitalization does not has to match and CoW would match COW.</td>
+</tr>
+</table>
+
+<h3>Parsing</h3>
+<table>
+<tr>
+<td>Parse options - Add asterisk</td>
+<td>Add a * before every item</td>
+</tr>
+<tr>
+<td>Parse options - Add space</td>
+<td>Add a space before every item (if the asterisk is also checked, the space is right after it)</td>
+</tr>
+<tr>
+<td>Parse options - Add square brackets</td>
+<td>Add [[ before and ]] after every item (useful for export to AutoWikiBrowser or MediaWiki pages)</td>
+</tr>
+<tr>
+<td>Parse options - Add number sign</td>
+<td>Add # before every item</td>
+</tr>
+<tr>
+<td>Parse options - Add custom character</td>
+<td>Not satisfied with the result? Try your own combination of characters here. You can use \n and \t to present newline and tab. The first text box is before the item, the second is after the item. Use the delimiter text box for extra characters between items. The delimiter is not added after the last item.</td>
+</tr>
+<tr>
+<td>Delimiter - New line</td>
+<td>The delimiter between items in the result is a new line.</td>
+</tr>
+<tr>
+<td>Delimiter - Space</td>
+<td>The delimiter between items in the result is a space.</td>
+</tr>
+<tr>
+<td>Delimiter - Period</td>
+<td>The delimiter between items in the result is a period.</td>
+</tr>
+<tr>
+<td>Delimiter - Comma</td>
+<td>The delimiter between items in the result is a comma.</td>
+</tr>
+<tr>
+<td>Delimiter - Custom</td>
+<td>The delimiter between items in the result is your own combination of characters. You can use \n to represent newline and \t to represent tab.</td>
+</tr>
+</table>
+<h3>Namespaces</h3>
+Include the namespaces you select. You can also change this on the main screen.<br><br>
+Notes:
+<ul>
+	<li>Talk checked, user/category/... unchecked -> user_talk/category_talk/..._talk is shown (talk namespace takes precedence)</li>
+	<li>Talk checked, archive unchecked -> talk archives are not shown (archive filters out every archive page)</li>
+</ul>
+Namespaces are not remembered between sessions.
+
+<h3>Filters</h3>
+Advanced settings for the internal filters of WikiList.
+<table>
+<tr>
+<td>Enable filters for WhatLinksHere/LinkSearch</td>
+<td>Disabling this speeds up the parsing. Don't disable this if you want to paste results from MediaWiki sites. Normally these filters should be enabled.</td>
+</tr>
+<tr>
+<td>Enable Special filter</td>
+<td>Enables the filter for the Special namespace. Usually the Special namespace filter is not used, so it's disabled by default.</td>
+</tr>
+<tr>
+<td>Enable Archive filter</td>
+<td>Enables the filter for the Archive namespace. Usually used, so it's enabled by default.</td>
+</tr>
+<tr>
+<td>Right to left (RTL) support for WhatLinksHere</td>
+<td>Enables support for right-to-left languages when using WhatLinksHere. Can be useful. Use force to make unsupported RTL languages work and disable this option if you experience problems or if you never use RTL languages. Disabling this option speeds up WikiList a fraction.</td>
+</tr>
+</table>
+
+<h3>Replacements</h3>
+Replace one word with another (or nothing). Replacements are remembered between sessions.
+<table>
+<tr>
+<td>#</td>
+<td>Row number</td>
+</tr>
+<tr>
+<td>From</td>
+<td>Text to replace.</td>
+</tr>
+<tr>
+<td>To</td>
+<td>Replacement text. If you don't fill in a replacement text, the text to replace just gets removed from the output.</td>
+</tr>
+<tr>
+<td>Clear</td>
+<td>Remove all replacements from the list.</td>
+</tr>
+</table>
+
+<h3>Advanced</h3>
+You might want to change the behaviour of WikiList with these advanced settings.
+<table>
+<tr>
+<td>Auto save mode</td>
+<td>When automatic save mode is on (sidebar option), save the file to /home/$USER/wikilistoutputINSTANCENUMBER.txt. You can choose to save to the file on paste, when clicking the save button or immediately when something changes.</td>
+</tr>
+<tr>
+<td>De-duplication mode</td>
+<td>The mode for removing duplicate lines. Sort (built-in) is the default when Perl is not installed. The Perl mode does not require sorting the results.</td>
+</tr>
+<tr>
+<td>Search limit</td>
+<td>Limit the returned results from searches to prevent long waiting times with broad queries. You will get a question after this number of items, asking if you want to see them all. Values between 5000 and 20000 make sense, but you can always go higher or lower. You can also increment/decrement values by scrolling in the text box.</td>
+</tr>
+<tr>
+<td>Keep debug information</td>
+<td>Save debug information to disk when quitting WikiList. Defaults to $XDG_DATA_HOME/wikilist/debug.log. This usually means /home/$USER/.local/share/wikilist/debug.log.</td>
+</tr>
+<tr>
+<td>Reset defaults</td>
+<td>Changes all the settings immediately to their default values (including the language). You can also remove $XDG_CONFIG_HOME/wikilist/wikilist.conf which is usually ~/.config/wikilist/wikilist.conf to get the same effect.</td>
+</tr>
+</table>
+
+<h2>Sidebar options</h2>
+You can hide the sidebar in View -> Sidebar.
+<table>
+<tr>
+<td>Clear</td>
+<td>Clear input and results.</td>
+</tr>
+<tr>
+<td>Namespaces</td>
+<td>Select the namespaces you would like to activate. Unchecked namespaces are not included in the result. For example, if you uncheck Wikipedia, lines containing "Wikipedia:" won't be included.</td>
+</tr>
+<tr>
+<td>LinkSearch</td>
+<td>Type a term and click LinkSearch (you can also press the Enter/Return key). Your results will appear in the lower textbox.
+</tr>
+<tr>
+<td>Sort</td>
+<td>Sort result alphabetically</td>
+</tr>
+<tr>
+<td>No duplicates</td>
+<td>Remove double lines in the result, using the de-duplication mode set in Preferences -> Advanced.</td>
+</tr>
+<tr>
+<td>Automatic save</td>
+<td>Enable the automatic save mode, as specified in Preferences -> Advanced. This saves the results to a file without asking for a filename.</td>
+</tr>
+</table>
+<h3>Experiments</h3>
+
+<table>
+<tr>
+<td>Show startup info</td>
+<td>Show informative startup information (language, de-duplication mode). Takes effect on next launch.</td>
+</tr>
+<tr>
+<td>Enable</td>
+<td>Enable the experiments to get a few more features (mostly developer-oriented).</td>
+</tr>
+</table>
+
+<h2>Ultimate speed</h2>
+To speed up parsing, you can:
+<ul>	
+	<li>go to Preferences -> Advanced and disable <em>Enable Special filter</em></li>
+	<li>go to Preferences -> Advanced and disable <em>RTL support for WhatLinksHere</em></li>
+	<li>go to Preferences -> Advanced and disable <em>Enable filters for WhatLinksHere/LinkSearch</em> (not recommended)</li>
+	<li>disable de-duplication</li>
+	<li>disable sort</li>
+</ul>
+
+<h2>Debugging</h2>
+You can debug WikiList by starting WikiList from the command line. Warnings and errors are printed on the standard output, but can be found in the debug log too.
+
+<h3>Warnings and errors</h3>
+You can get warnings while using the built-in LinkSearch tool. These warnings can be displayed in a message window or in the debug window.
+
+<table>
+<tr>
+<td>GetPage [IOWeb] Warning: error 404</td>
+<td>Means 404 was found in the text received by GetPage. Usually this can be safely ignored.</td>
+</tr>
+<tr>
+<td>LinkSearch [Preferences.class] Warning: no LinkSearch code given for a built-in project which requires a code. Using LinkSearchCode English.</td>
+<td>Means there was no LinkSearch code found in your Settings. If you want to use the English version of the built-in project, this error can be safely ignored.</td>
+</tr>
+<tr>
+<td>LinkSearch [WikiList.class] MediaWiki API version too low: list property not supported</td>
+<td>The API version on that specific website is too low to support LinkSearch.</td>
+</tr>
+<tr>
+<td>LinkSearch [WikiList.class] MediaWiki API - read denied</td>
+<td>This API requires read permissions, which you don't have.</td>
+</tr>
+<tr>
+<td>Couldn't resolve host name</td>
+<td>The website you are trying to add is down or does not allow access.</td>
+</tr>
+</table>
+
+<h2>Shortcuts</h2>
+<h3>Editing</h3>
+<table>
+	<tr><th>Function</th><th>Linux</th><th>Windows</th>
+	<tr><td>Select all</td><td>CTRL+A</td><td>CTRL+A</td></tr>		
+	<tr><td>Cut</td><td>CTRL+X</td><td>CTRL+X</td>	
+	<tr><td>Copy</td><td>CTRL+C</td><td>CTRL+C</td></tr>
+	<tr><td>Paste</td><td>CTRL+V</td><td>CTRL+V</td>
+	<tr><td>Paste special</td><td>CTRL+SHIFT+V</td><td>N.A.</td>
+	<tr><td>Replacements</td><td>CTRL+H</td><td>N.A.</td></tr>
+	<tr><td>Parse options</td><td>CTRL+P</td><td>N.A.</td></tr>
+	<tr><td>Clear list</td><td>CTRL+N</td><td>?</td></tr>
+	<tr><td>Make list</td><td>CTRL+M</td><td>?</td></tr>
+</table>
+<h3>Options</h3>
+<table>
+		<tr><th>Function</th><th>Linux</th><th>Windows</th>
+		<tr><td>Toggle tips</td><td>F2</td><td>N.A.</td>
+		<tr><td>Toggle auto save mode</td><td>F3</td><td>N.A.</td></tr>
+		<tr><td>Toggle debug window</td><td>CTRL+D</td><td>N.A.</td></tr>
+		<tr><td>Hide/close window</td><td>ESC</td><td>N.A.</td></tr>
+		<tr><td>Open file</td><td>CTRL+O</td><td>N.A.</td></tr>
+		<tr><td>Save file</td><td>CTRL+S</td><td>CTRL+S</td></tr>
+		<tr><td>Preferences</td><td>F12</td><td>?</td></tr>
+		<tr><td>Debug</td><td>CTRL+D</td><td>N.A.</td></tr>
+		<tr><td>Exit</td><td>CTRL+Q / ALT+F4 / ESC</td><td>ALT+F4</td></tr>
+</table>
+		</div>
+
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Bio</h5>
+						<p class="grey-text text-lighten-4">I am a passionate software developer living in Melsele, Belgium. Donations help to continue the projects above and are very welcome.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Donate using PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Donate using Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Quick links</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Sitemap</a></li>
+							<li><a class="white-text" href="/en/linux/">Linux (archive)</a></li>
+							<li><a class="white-text" href="/en/contact">Contact</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Keep in touch</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/en/license/">License</a>
+				</div>
+			</div>
+		</footer>
+
+	</body>
+</html>

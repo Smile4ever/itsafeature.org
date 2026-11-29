@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - una herramienta para generar listas para Wikipedia" />
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, Its a feature, computergeoffrey, smile">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList - Manual | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/es/" class="brand-logo">
+					Geoffrey De Belie <small>Pasión por la tecnología</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/es/">Inicio</a></li>
+					<li><a href="/es/wikipedia/">Wikipedia</a></li>
+					<li><a href="/es/media/">En los medios</a></li>
+					<li><a href="/es/contact/">Contacto</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/es/">Inicio</a></li>
+					<li><a href="/es/wikipedia/">Wikipedia</a></li>
+					<li><a href="/es/media/">En los medios</a></li>
+					<li><a href="/es/contact/">Contacto</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Abrir menú" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Cambiar idioma"><img src="../../img/language.svg" alt="Cambiar idioma" width="35" height="35" /></a>
+			</div>
+		</nav>
+		<div id="content" class="container doc">
+<h1>Manual de WikiList</h1>
+<p class="page-lead">Este manual se escribió para WikiList 0.5. &copy; 2014 Geoffrey De Belie</p>
+
+<h2>Configuración</h2>
+La configuración se recuerda entre sesiones. Consulta Restablecer valores predeterminados en Preferencias -> Avanzado para restaurar la configuración por defecto. También puedes borrar el archivo de configuración cuando WikiList esté cerrado. Este archivo suele estar en /home/$USER/.config/wikilist/wikilist.conf.
+<h3>Idioma</h3>
+<table>
+<tr>
+<td>Idioma</td>
+<td>Idioma de la interfaz de WikiList - no afecta a las búsquedas</td>
+</tr>
+<tr>
+<td>Código de LinkSearch</td>
+<td>Código del proyecto, usado como subdominio. Puede estar vacío para proyectos añadidos a mano.</td>
+</tr>
+<tr>
+<td>Proyecto</td>
+<td>En el proyecto seleccionado se buscará con el código de LinkSearch</td>
+</tr>
+<tr>
+<td>Añadir proyecto</td>
+<td>Puedes añadir proyectos wiki a la lista si usan MediaWiki. El texto se vuelve rojo cuando WikiList no puede añadir el proyecto a la lista.</td>
+</tr>
+<tr>
+<td>Tiempo de espera al añadir un proyecto</td>
+<td>Este ajuste permite que funcionen sitios MediaWiki lentos.</td>
+</tr>
+</table>
+
+<h3>Palabras clave</h3>
+Las palabras clave no se recuerdan entre sesiones.
+<table>
+<tr>
+<td>Añadir palabra clave</td>
+<td>Cuando la palabra clave añadida aparece en una línea de entrada, toda la línea se filtra de la salida. Si no quieres eliminar toda la línea sino solo una parte, consulta la sección de sustituciones del manual.</td>
+</tr>
+<tr>
+<td>Quitar palabra clave</td>
+<td>Permite que la palabra clave aparezca en la salida.</td>
+</tr>
+<tr>
+<td>Las palabras clave distinguen mayúsculas y minúsculas</td>
+<td>Si está marcado, las palabras clave deben coincidir exactamente en mayúsculas y minúsculas. Si no está marcado, no hace falta que coincidan y CoW coincidiría con COW.</td>
+</tr>
+</table>
+
+<h3>Procesamiento</h3>
+<table>
+<tr>
+<td>Opciones de procesamiento - Añadir asterisco</td>
+<td>Añade un * antes de cada elemento</td>
+</tr>
+<tr>
+<td>Opciones de procesamiento - Añadir espacio</td>
+<td>Añade un espacio antes de cada elemento (si también está marcado el asterisco, el espacio va justo después)</td>
+</tr>
+<tr>
+<td>Opciones de procesamiento - Añadir corchetes</td>
+<td>Añade [[ antes y ]] después de cada elemento (útil para exportar a AutoWikiBrowser o a páginas de MediaWiki)</td>
+</tr>
+<tr>
+<td>Opciones de procesamiento - Añadir almohadilla</td>
+<td>Añade # antes de cada elemento</td>
+</tr>
+<tr>
+<td>Opciones de procesamiento - Añadir carácter personalizado</td>
+<td>¿No te convence el resultado? Prueba aquí tu propia combinación de caracteres. Puedes usar \n y \t para representar un salto de línea y un tabulador. El primer cuadro de texto va antes del elemento y el segundo después. Usa el cuadro del delimitador para caracteres extra entre elementos. El delimitador no se añade después del último elemento.</td>
+</tr>
+<tr>
+<td>Delimitador - Nueva línea</td>
+<td>El delimitador entre elementos del resultado es un salto de línea.</td>
+</tr>
+<tr>
+<td>Delimitador - Espacio</td>
+<td>El delimitador entre elementos del resultado es un espacio.</td>
+</tr>
+<tr>
+<td>Delimitador - Punto</td>
+<td>El delimitador entre elementos del resultado es un punto.</td>
+</tr>
+<tr>
+<td>Delimitador - Coma</td>
+<td>El delimitador entre elementos del resultado es una coma.</td>
+</tr>
+<tr>
+<td>Delimitador - Personalizado</td>
+<td>El delimitador entre elementos del resultado es tu propia combinación de caracteres. Puedes usar \n para un salto de línea y \t para un tabulador.</td>
+</tr>
+</table>
+<h3>Espacios de nombres</h3>
+Incluye los espacios de nombres que selecciones. También puedes cambiarlo en la pantalla principal.<br><br>
+Notas:
+<ul>
+	<li>Discusión marcado, usuario/categoría/... sin marcar -> se muestra usuario_discusión/categoría_discusión/..._discusión (el espacio de discusión tiene prioridad)</li>
+	<li>Discusión marcado, archivo sin marcar -> no se muestran los archivos de discusión (archivo filtra todas las páginas de archivo)</li>
+</ul>
+Los espacios de nombres no se recuerdan entre sesiones.
+
+<h3>Filtros</h3>
+Ajustes avanzados de los filtros internos de WikiList.
+<table>
+<tr>
+<td>Activar filtros para Lo que enlaza aquí/LinkSearch</td>
+<td>Desactivarlo acelera el procesamiento. No lo desactives si quieres pegar resultados de sitios MediaWiki. Normalmente estos filtros deben estar activados.</td>
+</tr>
+<tr>
+<td>Activar filtro Especial</td>
+<td>Activa el filtro del espacio de nombres Especial. Normalmente no se usa, por eso está desactivado por defecto.</td>
+</tr>
+<tr>
+<td>Activar filtro Archivo</td>
+<td>Activa el filtro del espacio de nombres Archivo. Normalmente se usa, por eso está activado por defecto.</td>
+</tr>
+<tr>
+<td>Soporte de derecha a izquierda (RTL) para Lo que enlaza aquí</td>
+<td>Activa el soporte para idiomas de derecha a izquierda al usar Lo que enlaza aquí. Puede ser útil. Usa forzar para que funcionen idiomas RTL no compatibles y desactiva esta opción si tienes problemas o si nunca usas idiomas RTL. Desactivarla acelera WikiList un poco.</td>
+</tr>
+</table>
+
+<h3>Sustituciones</h3>
+Sustituye una palabra por otra (o por nada). Las sustituciones se recuerdan entre sesiones.
+<table>
+<tr>
+<td>#</td>
+<td>Número de fila</td>
+</tr>
+<tr>
+<td>De</td>
+<td>Texto que se va a sustituir.</td>
+</tr>
+<tr>
+<td>A</td>
+<td>Texto de sustitución. Si no rellenas un texto de sustitución, el texto a sustituir simplemente se elimina de la salida.</td>
+</tr>
+<tr>
+<td>Borrar</td>
+<td>Elimina todas las sustituciones de la lista.</td>
+</tr>
+</table>
+
+<h3>Avanzado</h3>
+Quizás quieras cambiar el comportamiento de WikiList con estos ajustes avanzados.
+<table>
+<tr>
+<td>Modo de guardado automático</td>
+<td>Cuando el guardado automático está activado (opción de la barra lateral), guarda el archivo en /home/$USER/wikilistoutputNUMERODEINSTANCIA.txt. Puedes elegir guardar al pegar, al hacer clic en el botón de guardar o inmediatamente cuando algo cambia.</td>
+</tr>
+<tr>
+<td>Modo de eliminación de duplicados</td>
+<td>El modo para eliminar líneas duplicadas. Ordenar (integrado) es el modo por defecto cuando Perl no está instalado. El modo Perl no requiere ordenar los resultados.</td>
+</tr>
+<tr>
+<td>Límite de búsqueda</td>
+<td>Limita los resultados devueltos por las búsquedas para evitar esperas largas con consultas amplias. Tras este número de elementos se te preguntará si quieres verlos todos. Los valores entre 5000 y 20000 tienen sentido, pero siempre puedes subir o bajar. También puedes aumentar o reducir los valores desplazando la rueda del ratón en el cuadro de texto.</td>
+</tr>
+<tr>
+<td>Conservar información de depuración</td>
+<td>Guarda la información de depuración en el disco al salir de WikiList. Por defecto en $XDG_DATA_HOME/wikilist/debug.log, que normalmente es /home/$USER/.local/share/wikilist/debug.log.</td>
+</tr>
+<tr>
+<td>Restablecer valores predeterminados</td>
+<td>Cambia inmediatamente todos los ajustes a sus valores por defecto (incluido el idioma). También puedes borrar $XDG_CONFIG_HOME/wikilist/wikilist.conf, que normalmente es ~/.config/wikilist/wikilist.conf, para obtener el mismo efecto.</td>
+</tr>
+</table>
+
+<h2>Opciones de la barra lateral</h2>
+Puedes ocultar la barra lateral en Ver -> Barra lateral.
+<table>
+<tr>
+<td>Borrar</td>
+<td>Borra la entrada y los resultados.</td>
+</tr>
+<tr>
+<td>Espacios de nombres</td>
+<td>Selecciona los espacios de nombres que quieres activar. Los espacios de nombres sin marcar no se incluyen en el resultado. Por ejemplo, si desmarcas Wikipedia, no se incluirán las líneas que contengan "Wikipedia:".</td>
+</tr>
+<tr>
+<td>LinkSearch</td>
+<td>Escribe un término y haz clic en LinkSearch (también puedes pulsar Intro). Los resultados aparecerán en el cuadro de texto inferior.</td>
+</tr>
+<tr>
+<td>Ordenar</td>
+<td>Ordena el resultado alfabéticamente</td>
+</tr>
+<tr>
+<td>Sin duplicados</td>
+<td>Elimina las líneas repetidas del resultado, usando el modo de eliminación de duplicados ajustado en Preferencias -> Avanzado.</td>
+</tr>
+<tr>
+<td>Guardado automático</td>
+<td>Activa el modo de guardado automático, tal como se indica en Preferencias -> Avanzado. Guarda los resultados en un archivo sin pedir un nombre.</td>
+</tr>
+</table>
+<h3>Experimentos</h3>
+
+<table>
+<tr>
+<td>Mostrar información de inicio</td>
+<td>Muestra información al iniciar (idioma, modo de eliminación de duplicados). Se aplica en el siguiente inicio.</td>
+</tr>
+<tr>
+<td>Activar</td>
+<td>Activa los experimentos para obtener algunas funciones más (sobre todo para desarrolladores).</td>
+</tr>
+</table>
+
+<h2>Máxima velocidad</h2>
+Para acelerar el procesamiento puedes:
+<ul>
+	<li>ir a Preferencias -> Avanzado y desactivar <em>Activar filtro Especial</em></li>
+	<li>ir a Preferencias -> Avanzado y desactivar <em>Soporte RTL para Lo que enlaza aquí</em></li>
+	<li>ir a Preferencias -> Avanzado y desactivar <em>Activar filtros para Lo que enlaza aquí/LinkSearch</em> (no recomendado)</li>
+	<li>desactivar la eliminación de duplicados</li>
+	<li>desactivar la ordenación</li>
+</ul>
+
+<h2>Depuración</h2>
+Puedes depurar WikiList iniciándolo desde la línea de comandos. Las advertencias y los errores se muestran en la salida estándar, pero también aparecen en el registro de depuración.
+
+<h3>Advertencias y errores</h3>
+Puedes recibir advertencias al usar la herramienta LinkSearch integrada. Estas advertencias se pueden mostrar en una ventana de mensaje o en la ventana de depuración.
+
+<table>
+<tr>
+<td>GetPage [IOWeb] Warning: error 404</td>
+<td>Significa que se encontró 404 en el texto recibido por GetPage. Normalmente se puede ignorar sin problema.</td>
+</tr>
+<tr>
+<td>LinkSearch [Preferences.class] Warning: no LinkSearch code given for a built-in project which requires a code. Using LinkSearchCode English.</td>
+<td>Significa que no se encontró ningún código de LinkSearch en tu configuración. Si quieres usar la versión en inglés del proyecto integrado, puedes ignorar este error sin problema.</td>
+</tr>
+<tr>
+<td>LinkSearch [WikiList.class] MediaWiki API version too low: list property not supported</td>
+<td>La versión de la API en ese sitio web es demasiado antigua para admitir LinkSearch.</td>
+</tr>
+<tr>
+<td>LinkSearch [WikiList.class] MediaWiki API - read denied</td>
+<td>Esta API requiere permisos de lectura que no tienes.</td>
+</tr>
+<tr>
+<td>Couldn't resolve host name</td>
+<td>El sitio web que intentas añadir no está disponible o no permite el acceso.</td>
+</tr>
+</table>
+
+<h2>Atajos de teclado</h2>
+<h3>Edición</h3>
+<table>
+	<tr><th>Función</th><th>Linux</th><th>Windows</th></tr>
+	<tr><td>Seleccionar todo</td><td>CTRL+A</td><td>CTRL+A</td></tr>
+	<tr><td>Cortar</td><td>CTRL+X</td><td>CTRL+X</td></tr>
+	<tr><td>Copiar</td><td>CTRL+C</td><td>CTRL+C</td></tr>
+	<tr><td>Pegar</td><td>CTRL+V</td><td>CTRL+V</td></tr>
+	<tr><td>Pegado especial</td><td>CTRL+SHIFT+V</td><td>N/D</td></tr>
+	<tr><td>Sustituciones</td><td>CTRL+H</td><td>N/D</td></tr>
+	<tr><td>Opciones de procesamiento</td><td>CTRL+P</td><td>N/D</td></tr>
+	<tr><td>Borrar lista</td><td>CTRL+N</td><td>?</td></tr>
+	<tr><td>Crear lista</td><td>CTRL+M</td><td>?</td></tr>
+</table>
+<h3>Opciones</h3>
+<table>
+		<tr><th>Función</th><th>Linux</th><th>Windows</th></tr>
+		<tr><td>Mostrar/ocultar consejos</td><td>F2</td><td>N/D</td></tr>
+		<tr><td>Activar/desactivar guardado automático</td><td>F3</td><td>N/D</td></tr>
+		<tr><td>Mostrar/ocultar ventana de depuración</td><td>CTRL+D</td><td>N/D</td></tr>
+		<tr><td>Ocultar/cerrar ventana</td><td>ESC</td><td>N/D</td></tr>
+		<tr><td>Abrir archivo</td><td>CTRL+O</td><td>N/D</td></tr>
+		<tr><td>Guardar archivo</td><td>CTRL+S</td><td>CTRL+S</td></tr>
+		<tr><td>Preferencias</td><td>F12</td><td>?</td></tr>
+		<tr><td>Depurar</td><td>CTRL+D</td><td>N/D</td></tr>
+		<tr><td>Salir</td><td>CTRL+Q / ALT+F4 / ESC</td><td>ALT+F4</td></tr>
+</table>
+		</div>
+
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Biografía</h5>
+						<p class="grey-text text-lighten-4">Soy un desarrollador de software apasionado que vive en Melsele, Bélgica. Las donaciones ayudan a continuar los proyectos de arriba y son muy bienvenidas.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Donar con PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Donar con Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Enlaces rápidos</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Mapa del sitio</a></li>
+							<li><a class="white-text" href="/es/linux/">Linux (archivo)</a></li>
+							<li><a class="white-text" href="/es/contact/">Contacto</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Sigamos en contacto</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/es/license/">Licencia</a>
+				</div>
+			</div>
+		</footer>
+
+	</body>
+</html>

@@ -1,0 +1,4 @@
+Options +Indexes
+IndexOptions FancyIndexing HTMLTable
+IndexStyleSheet /css/autoindex.css
+IndexOptions NameWidth=*

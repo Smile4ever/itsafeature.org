@@ -1,0 +1,80 @@
+Format: 1.8
+Date: Fri, 24 Jan 2014 12:00:00 +0000
+Source: wikilist
+Binary: wikilist
+Architecture: source all
+Version: 0.5.0-3
+Distribution: unstable
+Urgency: low
+Maintainer: Geoffrey De Belie <computergeoffrey@zoho.com>
+Changed-By: Geoffrey De Belie <computergeoffrey@zoho.com>
+Description: 
+ wikilist   - WikiList
+Changes: 
+ wikilist (0.5.0-3) unstable; urgency=low
+ .
+   * Fixes for WhatLinksHere
+   * Fix: don't initiate MakeList() when there is no input
+   * Fix: filter namespaces didn't work
+   * Fix: some parts aren't translated
+   * Fix: accents didn't work
+   * Fix to support more than 500 items in list
+   * Fix: save doesn't work
+   * Fix: allow to include http:// in search queries when using asterisks
+   * Fix: when unselecting deduplicate, sort also gets disabled
+   * Fix: no native build for Debian
+   * Fix: localisation for Wikipedia namespace in Preferences window
+   * Fix: tray icon prevents WikiList from closing
+   * Fix: forward slash not supported in LinkSearch queries
+   * Fix: tips do not change when language is switched
+   * Fix: crash on built-in sort algorithm when pressing tab
+   * Fix: crash caused by calling wrong form for de-duplication
+   * Fix: segmentation crash on close
+   * Added support for many Wikipedias when using LinkSearch
+   * Added support for many Wikipedias when using WhatLinksHere
+   * Added support for ZEUS mode on nlwiki
+   * Added support for FTP and HTTPS when using LinkSearch
+   * Added option to choose which language version to use with built-in LinkSearch
+   * Added question to set the project language for built-in LinkSearch when changing languages
+   * Added experimental support for RTL languages as input when using WhatLinksHere
+   * Added menu bar and about window
+   * Added CTRL+Q shortcut to exit, CTRL+N to clear list, F12 to open Preferences
+   * Added double click on output for save
+   * Added error message for invalid query
+   * Added support to remember some settings like the selected UI language
+   * Added exclude keywords (you can use the delete and enter/return keys on your keyboard)
+   * Added debug mode (CTRL+D) with dynamic resize
+   * Added option to use asterisks for output lists
+   * Added help button
+   * Added progress bar
+   * Added support for XDG Base Directory Specification
+   * Added paste special for CSV files and quicker parsing
+   * Added tips to guide the beginning user. You can disable these tips.
+   * Added tray icon
+   * Added deduplication mode which does not require sort
+   * Added button to restore default settings
+   * Added authors to about window
+   * Change: About window now uses tabstrip
+   * Change: Preferences are now in an iconpanel
+   * Change: You can now resize the main window - the contents will adjust to the width and height
+   * Change: Exclude te beoordelen/te verwijderen/MediaWiki:
+   * Change: Code cleanup
+   * Change: Performance improvements
+   * Change: don't call Preferences window at startup
+   * Change: prevent MakeList from being executed at startup
+   * Change: prevent Deduplicate from being executed at startup if enabled
+   * Change: translated code comments and code to English
+   * Change: copyright notice updated
+   * Change: specific Ubuntu package
+Checksums-Sha1: 
+ 29481ebcb46c85dbafe47432fb8dabc394c0b08c 1427 wikilist_0.5.0-3.dsc
+ 40616c8a0b56d51649a7319995b7243e5b09f69a 2762 wikilist_0.5.0-3.diff.gz
+ 76099b710b7ab875c0fa40948b15a5d6eb31b00b 196438 wikilist_0.5.0-3_all.deb
+Checksums-Sha256: 
+ f6a07729323c0b9ae55f4789f72402b2d6fc490048a93ad863f3a6b93d1e3f7b 1427 wikilist_0.5.0-3.dsc
+ 4dda58afe1f81e2eb44a779d3d53adb96e867272b9452fe9446c8805f8b6bdf5 2762 wikilist_0.5.0-3.diff.gz
+ 4af688a0cea3bb8129002e63dadf7469035c4393757900e40983cd1568e52b92 196438 wikilist_0.5.0-3_all.deb
+Files: 
+ b8f1cb5f1c1c7e6867798928a43a180c 1427 contrib/editors optional wikilist_0.5.0-3.dsc
+ 41c41d993fd08e6491b900fc32a52a1e 2762 contrib/editors optional wikilist_0.5.0-3.diff.gz
+ 5a5b4fff24b90f4d1a230310646dd721 196438 contrib/editors optional wikilist_0.5.0-3_all.deb

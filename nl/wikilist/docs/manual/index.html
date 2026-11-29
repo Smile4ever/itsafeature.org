@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="nl">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - software om (artikel)lijsten te genereren voor Wikipedia" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, computergeoffrey, smile, wikilist">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList - Handleiding | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/nl/" class="brand-logo">
+					Geoffrey De Belie <small>Passie voor technologie</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/nl/">Home</a></li>
+					<li><a href="/nl/wikipedia/">Wikipedia</a></li>
+					<li><a href="/nl/media/">In de media</a></li>
+					<li><a href="/nl/contact/">Contact</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/nl/">Home</a></li>
+					<li><a href="/nl/wikipedia/">Wikipedia</a></li>
+					<li><a href="/nl/media/">In de media</a></li>
+					<li><a href="/nl/contact/">Contact</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Menu openen" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Taal veranderen"><img src="../../img/language.svg" alt="Taal veranderen" width="35" height="35" /></a>
+			</div>
+		</nav>
+		<div id="content" class="container doc">
+<h1>Handleiding WikiList</h1>
+<p class="page-lead">Deze handleiding is geschreven voor WikiList 0.5. &copy; 2014 Geoffrey De Belie</p>
+
+<h2>Instellingen</h2>
+Instellingen worden onthouden tussen sessies. Gebruik Standaardinstellingen herstellen in Voorkeuren -> Geavanceerd om de standaardinstellingen terug te zetten. Je kunt ook het instellingenbestand verwijderen terwijl WikiList gesloten is. Dat bestand staat meestal in /home/$USER/.config/wikilist/wikilist.conf.
+<h3>Taal</h3>
+<table>
+<tr>
+<td>Taal</td>
+<td>Taal van de interface van WikiList - heeft geen invloed op het zoeken</td>
+</tr>
+<tr>
+<td>LinkSearch-code</td>
+<td>Code van het project, gebruikt als subdomein. Kan leeg zijn voor zelf toegevoegde projecten.</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>In het gekozen project wordt gezocht met de LinkSearch-code</td>
+</tr>
+<tr>
+<td>Project toevoegen</td>
+<td>Je kunt wikiprojecten aan de lijst toevoegen als ze MediaWiki gebruiken. De tekst wordt rood als WikiList het project niet aan de lijst kan toevoegen.</td>
+</tr>
+<tr>
+<td>Time-out bij het toevoegen van een project</td>
+<td>Met deze instelling werken ook trage MediaWiki-sites.</td>
+</tr>
+</table>
+
+<h3>Trefwoorden</h3>
+Trefwoorden worden niet onthouden tussen sessies.
+<table>
+<tr>
+<td>Trefwoord toevoegen</td>
+<td>Komt het trefwoord voor in een invoerregel, dan wordt de hele regel uit de uitvoer gefilterd. Wil je niet de hele regel verwijderen maar alleen een deel ervan, kijk dan naar het onderdeel Vervangingen van de handleiding.</td>
+</tr>
+<tr>
+<td>Trefwoord verwijderen</td>
+<td>Het trefwoord mag weer in de uitvoer voorkomen.</td>
+</tr>
+<tr>
+<td>Trefwoorden zijn hoofdlettergevoelig</td>
+<td>Aangevinkt moeten trefwoorden exact overeenkomen, ook in hoofd- en kleine letters. Niet aangevinkt maakt dat niet uit en komt CoW overeen met COW.</td>
+</tr>
+</table>
+
+<h3>Verwerking</h3>
+<table>
+<tr>
+<td>Verwerkingsopties - Sterretje toevoegen</td>
+<td>Zet een * voor elk item</td>
+</tr>
+<tr>
+<td>Verwerkingsopties - Spatie toevoegen</td>
+<td>Zet een spatie voor elk item (staat het sterretje ook aan, dan komt de spatie er direct na)</td>
+</tr>
+<tr>
+<td>Verwerkingsopties - Vierkante haken toevoegen</td>
+<td>Zet [[ voor en ]] na elk item (handig voor export naar AutoWikiBrowser of MediaWiki-pagina's)</td>
+</tr>
+<tr>
+<td>Verwerkingsopties - Hekje toevoegen</td>
+<td>Zet een # voor elk item</td>
+</tr>
+<tr>
+<td>Verwerkingsopties - Eigen teken toevoegen</td>
+<td>Niet tevreden met het resultaat? Probeer hier je eigen combinatie van tekens. Gebruik \n en \t voor een nieuwe regel en een tab. Het eerste tekstvak komt voor het item, het tweede erna. Gebruik het tekstvak voor het scheidingsteken voor extra tekens tussen items. Na het laatste item wordt geen scheidingsteken toegevoegd.</td>
+</tr>
+<tr>
+<td>Scheidingsteken - Nieuwe regel</td>
+<td>Items in het resultaat worden gescheiden door een nieuwe regel.</td>
+</tr>
+<tr>
+<td>Scheidingsteken - Spatie</td>
+<td>Items in het resultaat worden gescheiden door een spatie.</td>
+</tr>
+<tr>
+<td>Scheidingsteken - Punt</td>
+<td>Items in het resultaat worden gescheiden door een punt.</td>
+</tr>
+<tr>
+<td>Scheidingsteken - Komma</td>
+<td>Items in het resultaat worden gescheiden door een komma.</td>
+</tr>
+<tr>
+<td>Scheidingsteken - Eigen</td>
+<td>Items in het resultaat worden gescheiden door je eigen combinatie van tekens. Gebruik \n voor een nieuwe regel en \t voor een tab.</td>
+</tr>
+</table>
+<h3>Naamruimten</h3>
+Neemt de naamruimten op die je selecteert. Je kunt dit ook in het hoofdscherm wijzigen.<br><br>
+Opmerkingen:
+<ul>
+	<li>Overleg aangevinkt, gebruiker/categorie/... niet aangevinkt -> overleg_gebruiker/overleg_categorie/overleg_... wordt getoond (de overlegnaamruimte heeft voorrang)</li>
+	<li>Overleg aangevinkt, archief niet aangevinkt -> overlegarchieven worden niet getoond (archief filtert elke archiefpagina weg)</li>
+</ul>
+Naamruimten worden niet onthouden tussen sessies.
+
+<h3>Filters</h3>
+Geavanceerde instellingen voor de interne filters van WikiList.
+<table>
+<tr>
+<td>Filters inschakelen voor Links naar deze pagina/LinkSearch</td>
+<td>Uitschakelen versnelt de verwerking. Schakel dit niet uit als je resultaten van MediaWiki-sites wilt plakken. Normaal staan deze filters aan.</td>
+</tr>
+<tr>
+<td>Filter voor Speciaal inschakelen</td>
+<td>Schakelt het filter voor de naamruimte Speciaal in. Meestal wordt dat filter niet gebruikt, daarom staat het standaard uit.</td>
+</tr>
+<tr>
+<td>Filter voor Archief inschakelen</td>
+<td>Schakelt het filter voor de naamruimte Archief in. Meestal wordt dat wel gebruikt, daarom staat het standaard aan.</td>
+</tr>
+<tr>
+<td>Ondersteuning voor rechts-naar-links (RTL) bij Links naar deze pagina</td>
+<td>Schakelt ondersteuning in voor talen die van rechts naar links geschreven worden, bij gebruik van Links naar deze pagina. Kan handig zijn. Gebruik Forceren om niet-ondersteunde RTL-talen toch te laten werken, en schakel de optie uit als je problemen hebt of nooit RTL-talen gebruikt. Uitschakelen maakt WikiList een fractie sneller.</td>
+</tr>
+</table>
+
+<h3>Vervangingen</h3>
+Vervang een woord door een ander woord (of door niets). Vervangingen worden onthouden tussen sessies.
+<table>
+<tr>
+<td>#</td>
+<td>Rijnummer</td>
+</tr>
+<tr>
+<td>Van</td>
+<td>Te vervangen tekst.</td>
+</tr>
+<tr>
+<td>Naar</td>
+<td>Vervangende tekst. Vul je niets in, dan wordt de te vervangen tekst gewoon uit de uitvoer verwijderd.</td>
+</tr>
+<tr>
+<td>Wissen</td>
+<td>Verwijdert alle vervangingen uit de lijst.</td>
+</tr>
+</table>
+
+<h3>Geavanceerd</h3>
+Met deze geavanceerde instellingen kun je het gedrag van WikiList aanpassen.
+<table>
+<tr>
+<td>Modus automatisch opslaan</td>
+<td>Staat automatisch opslaan aan (optie in de zijbalk), dan wordt het bestand opgeslagen in /home/$USER/wikilistoutputINSTANTIENUMMER.txt. Je kiest of er opgeslagen wordt bij het plakken, bij een klik op de knop Opslaan of meteen bij elke wijziging.</td>
+</tr>
+<tr>
+<td>Ontdubbelmodus</td>
+<td>De manier waarop dubbele regels verwijderd worden. Sorteren (ingebouwd) is de standaard als Perl niet geïnstalleerd is. De Perl-modus hoeft de resultaten niet te sorteren.</td>
+</tr>
+<tr>
+<td>Zoeklimiet</td>
+<td>Beperkt het aantal resultaten van zoekopdrachten, om lange wachttijden bij brede zoekvragen te vermijden. Na dit aantal items krijg je de vraag of je ze allemaal wilt zien. Waarden tussen 5000 en 20000 zijn zinvol, maar hoger of lager kan altijd. Je kunt de waarde ook verhogen of verlagen door te scrollen in het tekstvak.</td>
+</tr>
+<tr>
+<td>Foutopsporingsinformatie bewaren</td>
+<td>Slaat foutopsporingsinformatie op schijf op bij het afsluiten van WikiList. Standaard in $XDG_DATA_HOME/wikilist/debug.log, meestal /home/$USER/.local/share/wikilist/debug.log.</td>
+</tr>
+<tr>
+<td>Standaardinstellingen herstellen</td>
+<td>Zet alle instellingen meteen terug op hun standaardwaarde (ook de taal). Je kunt ook $XDG_CONFIG_HOME/wikilist/wikilist.conf verwijderen, meestal ~/.config/wikilist/wikilist.conf, voor hetzelfde effect.</td>
+</tr>
+</table>
+
+<h2>Opties in de zijbalk</h2>
+Je kunt de zijbalk verbergen via Beeld -> Zijbalk.
+<table>
+<tr>
+<td>Wissen</td>
+<td>Wist de invoer en de resultaten.</td>
+</tr>
+<tr>
+<td>Naamruimten</td>
+<td>Selecteer de naamruimten die je wilt inschakelen. Niet-aangevinkte naamruimten komen niet in het resultaat. Vink je bijvoorbeeld Wikipedia uit, dan worden regels met "Wikipedia:" niet opgenomen.</td>
+</tr>
+<tr>
+<td>LinkSearch</td>
+<td>Typ een zoekterm en klik op LinkSearch (of druk op Enter). De resultaten verschijnen in het onderste tekstvak.</td>
+</tr>
+<tr>
+<td>Sorteren</td>
+<td>Sorteert het resultaat alfabetisch</td>
+</tr>
+<tr>
+<td>Geen dubbele</td>
+<td>Verwijdert dubbele regels uit het resultaat, met de ontdubbelmodus die je in Voorkeuren -> Geavanceerd hebt ingesteld.</td>
+</tr>
+<tr>
+<td>Automatisch opslaan</td>
+<td>Schakelt de modus automatisch opslaan in, zoals ingesteld in Voorkeuren -> Geavanceerd. De resultaten worden dan in een bestand opgeslagen zonder naar een bestandsnaam te vragen.</td>
+</tr>
+</table>
+<h3>Experimenten</h3>
+
+<table>
+<tr>
+<td>Opstartinformatie tonen</td>
+<td>Toont informatie bij het opstarten (taal, ontdubbelmodus). Werkt vanaf de volgende keer opstarten.</td>
+</tr>
+<tr>
+<td>Inschakelen</td>
+<td>Schakelt de experimenten in voor een paar extra functies (vooral voor ontwikkelaars).</td>
+</tr>
+</table>
+
+<h2>Maximale snelheid</h2>
+Om de verwerking te versnellen kun je:
+<ul>
+	<li>in Voorkeuren -> Geavanceerd <em>Filter voor Speciaal inschakelen</em> uitzetten</li>
+	<li>in Voorkeuren -> Geavanceerd <em>RTL-ondersteuning voor Links naar deze pagina</em> uitzetten</li>
+	<li>in Voorkeuren -> Geavanceerd <em>Filters inschakelen voor Links naar deze pagina/LinkSearch</em> uitzetten (niet aanbevolen)</li>
+	<li>het ontdubbelen uitzetten</li>
+	<li>het sorteren uitzetten</li>
+</ul>
+
+<h2>Foutopsporing</h2>
+Je kunt WikiList debuggen door het vanaf de opdrachtregel te starten. Waarschuwingen en fouten verschijnen op de standaarduitvoer, maar staan ook in het foutopsporingslogboek.
+
+<h3>Waarschuwingen en fouten</h3>
+Bij het gebruik van de ingebouwde LinkSearch kun je waarschuwingen krijgen. Die verschijnen in een berichtvenster of in het foutopsporingsvenster.
+
+<table>
+<tr>
+<td>GetPage [IOWeb] Warning: error 404</td>
+<td>Er is 404 gevonden in de tekst die GetPage ontving. Meestal kun je dit gerust negeren.</td>
+</tr>
+<tr>
+<td>LinkSearch [Preferences.class] Warning: no LinkSearch code given for a built-in project which requires a code. Using LinkSearchCode English.</td>
+<td>Er is geen LinkSearch-code gevonden in je instellingen. Wil je de Engelse versie van het ingebouwde project gebruiken, dan kun je deze fout gerust negeren.</td>
+</tr>
+<tr>
+<td>LinkSearch [WikiList.class] MediaWiki API version too low: list property not supported</td>
+<td>De API-versie van die website is te oud om LinkSearch te ondersteunen.</td>
+</tr>
+<tr>
+<td>LinkSearch [WikiList.class] MediaWiki API - read denied</td>
+<td>Deze API vereist leesrechten, en die heb je niet.</td>
+</tr>
+<tr>
+<td>Couldn't resolve host name</td>
+<td>De website die je probeert toe te voegen is offline of geeft geen toegang.</td>
+</tr>
+</table>
+
+<h2>Sneltoetsen</h2>
+<h3>Bewerken</h3>
+<table>
+	<tr><th>Functie</th><th>Linux</th><th>Windows</th></tr>
+	<tr><td>Alles selecteren</td><td>CTRL+A</td><td>CTRL+A</td></tr>
+	<tr><td>Knippen</td><td>CTRL+X</td><td>CTRL+X</td></tr>
+	<tr><td>Kopiëren</td><td>CTRL+C</td><td>CTRL+C</td></tr>
+	<tr><td>Plakken</td><td>CTRL+V</td><td>CTRL+V</td></tr>
+	<tr><td>Plakken speciaal</td><td>CTRL+SHIFT+V</td><td>n.v.t.</td></tr>
+	<tr><td>Vervangingen</td><td>CTRL+H</td><td>n.v.t.</td></tr>
+	<tr><td>Verwerkingsopties</td><td>CTRL+P</td><td>n.v.t.</td></tr>
+	<tr><td>Lijst wissen</td><td>CTRL+N</td><td>?</td></tr>
+	<tr><td>Lijst maken</td><td>CTRL+M</td><td>?</td></tr>
+</table>
+<h3>Opties</h3>
+<table>
+		<tr><th>Functie</th><th>Linux</th><th>Windows</th></tr>
+		<tr><td>Tips tonen/verbergen</td><td>F2</td><td>n.v.t.</td></tr>
+		<tr><td>Automatisch opslaan aan/uit</td><td>F3</td><td>n.v.t.</td></tr>
+		<tr><td>Foutopsporingsvenster tonen/verbergen</td><td>CTRL+D</td><td>n.v.t.</td></tr>
+		<tr><td>Venster verbergen/sluiten</td><td>ESC</td><td>n.v.t.</td></tr>
+		<tr><td>Bestand openen</td><td>CTRL+O</td><td>n.v.t.</td></tr>
+		<tr><td>Bestand opslaan</td><td>CTRL+S</td><td>CTRL+S</td></tr>
+		<tr><td>Voorkeuren</td><td>F12</td><td>?</td></tr>
+		<tr><td>Foutopsporing</td><td>CTRL+D</td><td>n.v.t.</td></tr>
+		<tr><td>Afsluiten</td><td>CTRL+Q / ALT+F4 / ESC</td><td>ALT+F4</td></tr>
+</table>
+		</div>
+
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Bio</h5>
+						<p class="grey-text text-lighten-4">Ik ben een gepassioneerd softwareontwikkelaar woonachtig in Melsele, België. Donaties helpen bovenstaande projecten verder te zetten en worden erg geapprecieerd.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Doneren via PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Doneren via Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Snelle links</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Sitemap</a></li>
+							<li><a class="white-text" href="/nl/linux/">Linux (archief)</a></li>
+							<li><a class="white-text" href="/nl/contact">Contact</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">In contact blijven</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/nl/licentie/">Licentie</a>
+				</div>
+			</div>
+		</footer>
+
+	</body>
+</html>

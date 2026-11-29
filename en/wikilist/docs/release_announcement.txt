@@ -1,0 +1,26 @@
+https://itsafeature.org/en/wikilist/
+
+<h1>May 20, WikiList 0.5</h1>
+
+I'm happy to announce the release of WikiList 0.5. This new version contains many new features and important bugfixes. All users are advised to upgrade. You can consult the <a href="CHANGELOG">CHANGELOG</a> to see what's new. Download links: <a href="DEB">Debian/Ubuntu</a> - <a href="RPM">RPM (Fedora)</a> - ...
+
+<h2>New features</h2>
+This release brings support for a giant new set of Wikipedia language versions and variations, including ZEUS mode on nl.wikipedia.org. This brings the total supported language editions of Wikipedia (and other MediaWiki projects) to 235. Other new features include:
+<ul>
+	<li>Search & replace</li>
+	<li>Open input list from file (TXT, CSV)</li>
+	<li>Add your own wiki project (HTTP)</li>
+	<li>Quick mode</li>
+	<li>Shortcuts</li>
+	<li>Settings are remembered</li>
+	<li>Debug window</li>
+</ul>
+This version also ships with a brand new debug window, which can be accessed with CTRL+D. The debug log is stored in ~/.local/share/wikilist/debug.log.
+
+<h2>Bugfixes</h2>
+The namespace counters and filters work again, while the save functionality was restored. There was a lot of work done on making adding custom projects reliable. This release also removes the 500 items limitof items in the output list.
+
+The built-in LinkSearch function works even better, supporting FTP and HTTPS.
+
+<h2>Details</h2>
+Consult the manual for all functionality details, including shortcuts.

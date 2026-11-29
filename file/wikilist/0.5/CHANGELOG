@@ -1,0 +1,90 @@
+* Fri Jan 24 2014 Geoffrey De Belie <computergeoffrey@zoho.com> 0.5.0
+- Fixes for WhatLinksHere
+- Fix: don't initiate MakeList() when there is no input
+- Fix: filter namespaces didn't work
+- Fix: some parts aren't translated
+- Fix: accents didn't work
+- Fix to support more than 500 items in list
+- Fix: save doesn't work
+- Fix: allow to include http:// in search queries when using asterisks
+- Fix: when unselecting deduplicate, sort also gets disabled
+- Fix: no native build for Debian
+- Fix: localisation for Wikipedia namespace in Preferences window
+- Fix: tray icon prevents WikiList from closing
+- Fix: forward slash not supported in LinkSearch queries
+- Fix: tips do not change when language is switched
+- Fix: crash on built-in sort algorithm when pressing tab
+- Fix: crash caused by calling wrong form for de-duplication
+- Fix: segmentation crash on close
+- Added support for many Wikipedias when using LinkSearch
+- Added support for many Wikipedias when using WhatLinksHere
+- Added support for ZEUS mode on nlwiki
+- Added support for FTP and HTTPS when using LinkSearch
+- Added option to choose which language version to use with built-in LinkSearch
+- Added question to set the project language for built-in LinkSearch when changing languages
+- Added experimental support for RTL languages as input when using WhatLinksHere
+- Added menu bar and about window
+- Added CTRL+Q shortcut to exit, CTRL+N to clear list, F12 to open Preferences
+- Added double click on output for save
+- Added error message for invalid query
+- Added support to remember some settings like the selected UI language
+- Added exclude keywords (you can use the delete and enter/return keys on your keyboard)
+- Added debug mode (CTRL+D) with dynamic resize
+- Added option to use asterisks for output lists
+- Added help button
+- Added progress bar
+- Added support for XDG Base Directory Specification
+- Added paste special for CSV files and quicker parsing
+- Added tips to guide the beginning user. You can disable these tips.
+- Added tray icon
+- Added deduplication mode which does not require sort
+- Added button to restore default settings
+- Added authors to about window
+- Change: About window now uses tabstrip
+- Change: Preferences are now in an iconpanel
+- Change: You can now resize the main window - the contents will adjust to the width and height
+- Change: Exclude te beoordelen/te verwijderen/MediaWiki:
+- Change: Code cleanup
+- Change: Performance improvements
+- Change: don't call Preferences window at startup
+- Change: prevent MakeList from being executed at startup
+- Change: prevent Deduplicate from being executed at startup if enabled
+- Change: translated code comments and code to English
+- Change: copyright notice updated
+- Change: specific Ubuntu package
+
+* Sat Jul 09 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.1.0
+- Support for LinkSearch on en.wikipedia
+- Added multilanguage support
+- Added in-program LinkSearch
+- Fix for WhatLinksHere
+- New: quick manual
+- Added deduplicate list
+- Added sort list
+
+* Tue Jun 04 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.8
+- Made logo visible
+
+* Tue Jun 04 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.7
+- Added logo
+
+* Thu May 30 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.7
+- Optimised code for 500+ items (tested with 5000)
+- Namespace page counter
+
+* Wed May 29 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.6
+- Quick mode (save after making list)
+- Removed copy to clipboard
+- Rearranged buttons
+
+* Sun May 12 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.6
+- Support WhatLinksHere
+- More namespaces supported
+- Don't include archives, unless selected
+
+* Sat May 11 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.5
+- Focus on insertion textbox
+
+* Sat May 11 2013 Geoffrey De Belie <computergeoffrey@zoho.com> 0.0.4
+- First release
+

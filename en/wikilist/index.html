@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - a tool to generate lists for Wikipedia" />
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, Its a feature, computergeoffrey, smile">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/en/" class="brand-logo">
+					Geoffrey De Belie <small>Passion for technology</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/en/">Home</a></li>
+					<li><a href="/en/wikipedia/">Wikipedia</a></li>
+					<li><a href="/en/media/">In the media</a></li>
+					<li><a href="/en/contact/">Contact</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/en/">Home</a></li>
+					<li><a href="/en/wikipedia/">Wikipedia</a></li>
+					<li><a href="/en/media/">In the media</a></li>
+					<li><a href="/en/contact/">Contact</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Open menu" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Change language"><img src="../../img/language.svg" alt="Change language" width="35" height="35" /></a>
+			</div>
+		</nav>
+
+		<div id="content" class="container">
+			<section id="intro" class="row">
+				<div class="col s3">
+					<!-- WikiList sidebar -->
+					<ul>
+						<li><span class="titleul">Download:</span>
+							<ul>
+								<li><a href="/file/wikilist/0.5rc9/autotools/WikiList-0.5.0.tar.gz">Autotools</a></li>
+								<li><a href="/file/wikilist/0.5rc9/debian/wikilist_0.5.0-9_all.deb">Debian</a></li>
+								<li><a href="/file/wikilist/0.5rc9/fedora/wikilist-0.5.0-9.noarch.rpm">Fedora</a></li>
+								<li><a href="/file/wikilist/0.5rc9/mageia/wikilist-0.5.0-9mga.noarch.rpm">Mageia</a></li>
+								<li><a href="/file/wikilist/0.5rc9/mandriva/wikilist-0.5.0-9mdv.noarch.rpm">Mandriva</a></li>
+								<li><a href="/file/wikilist/0.5rc9/slackware/wikilist-0.5.0-noarch-9.tgz">Slackware</a></li>
+								<li><a href="/file/wikilist/0.5rc9/suse/wikilist-0.5.0-9suse.noarch.rpm">SUSE</a></li>
+								<li><a href="/file/wikilist/0.5rc9/ubuntu/wikilist_0.5.0-0ubuntu9_all.deb">Ubuntu</a></li>
+							</ul>
+						</li>
+						<li><span class="titleul">Documentation</span>
+							<ul>
+								<li><a href="/en/wikilist/docs/installation/">Installation instructions</a></li>
+								<li><a href="/en/wikilist/docs/manual">Manual</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="col s9">
+					<h2>WikiList - list transformator</h2>
+					
+					<a href="/img/wikilist/WikiList-mainwindow.png"><img src="/img/wikilist/WikiList-mainwindow-thumb.png" alt="WikiList main window" style="float: right;" /></a>
+					<p>WikiList is a program that creates lists based on LinkSearch or WhatLinksHere results. It can export the list to plain text format, making it suitable to import in AutoWikiBrowser among other tools for futher action. WikiList was created for Wikipedia, however it should also work with other wikis that are based on the MediaWiki software.</p>
+					Possible use cases:
+					<ul>
+						<li>Make a list of all pages that are affected by spam bots (by querying *.com, for example)</li>
+						<li>Transformate a list to another format (CSV to text, add separators)</li>
+					</ul>
+					
+					<h2>Features</h2>
+					WikiList has many different features.
+					<ul>
+						<li>Adjust list output: add asterisks, square brackets or spaces to a line</li>
+						<li>Import source lists from WhatLinksHere and LinkSearch</li>
+						<li>Built-in LinkSearch. Search LinkSearch on any MediaWiki site from within WikiList.</li>
+						<li>Add words to blacklist. Lines that contain one of these words get excluded from the list.</li>
+						<li>Filter namespaces. By default, all namespaces except for the main/article namespace get filtered out. You can change this by checking the namespaces you want to be included.</li>
+						<li>Import list from text file (plain text or CSV)</li>
+						<li>Export resulting list to text file</li>
+						<li>Quick mode: save immediately</li>
+						<li>Remember settings</li>
+						<li>Tips</li>
+					</ul>
+					
+					<h2>Quick start guide</h2>
+					<p>WikiList is designed to parse WhatLinksHere or LinkSearch results to a list of article names.</p>
+					<h3>Basic use - what is LinkSearch/WhatLinksHere?</h3>
+					<p>With LinkSearch you can list the article names or pages which link to a specific website. The LinkSearch query can be a website or a part of an URL. A query can begin with an asterisk and supports HTTP, HTTPS and FTP.</p>
+					<p>With WhatLinksHere you can list the article names that link to a specific page or transclude a template.</p>
+					<h3>Basic use - importing lists by copying</h3>
+					<p>Copy LinkSearch or WhatLinksHere results from Wikipedia or another MediaWiki site. These can be found by navigating (use the search field on the website) to https://website.org/wiki/Special:LinkSearch or https://website.org/wiki/Special:WhatLinksHere. Once you paste the items you copied, your results will appear in the lower textbox.</p>
+					<h3>Basic use - importing lists by using the built-in LinkSearch</h3>
+					<p>Another way to use WikiList, is to use the built-in LinkSearch. Enter your search query and press enter to see the results. Built-in LinkSearch can take a while to load and parse your results. The average waiting time differs from 1 to 15 seconds.</p>
+					<h3>Basic use - importing lists from disk</h3>
+					<p>In WikiList 0.5 you can import CSV files. Use File -> Open or press CTRL+O, choose your file, select the right delimiter and click paste. TXT files can also be imported. In TXT files, values must be separated by a newline.<p>		
+					<h3>Basic use - exporting lists</h3>
+					<p>Generated lists can be copied from the output textbox or saved as a text file by double clicking on the output textbox, pressing CTRL+S or pressing the Save button. When using the Save functionality, you will be asked for a file name and location for your plain text file.</p>
+					<h3>Changing the output</h3>
+					<p>You can change the results by:</p>
+					<ul>
+						<li>Filter on namespace: Select the namespaces you wish to include (Help, User, Talk) in the resulting list. By default, all namespaces that are listed on the right are excluded.</li>
+						<li>Remove duplicates: click the checkbox <em>No duplicates</em> to only see unique items. In Preferences -> Advanced you can set Deduplicate mode. Make sure you have Perl installed for the best user experience. Otherwise, sort will be automatically enabled. The default settings are fine.</li>
+						<li>Preferences window - Keywords: type a word, click add (or use return). Every line that contains the key word is now excluded from the resulting list (=blacklisted). If you want to remove a keyword, click on the keyword and press delete (on your keyboard or click on the button)</li>
+						<li>Preferences window - Parse options: check or uncheck an option to see the result.</li>
+					</ul>
+					You can save the results as a text file with the <em>Save</em>-button. You can also copy the results from the lower textbox.
+					
+					<h3>Extras</h3>
+					<ul>
+						<li>Change language: click Preferences and select your language you wish to use. This has no effect on the language version used in the built-in LinkSearch tool (which you can change below the language setting, or just click yes when they ask you to change the LinkSearch code).</li>
+						<li>RTL support: basic RTL support is built-in. RTL support can be extended by selecting Force (experimental) from Preferences -> Advanced. This will enable RTL filter support for all RTL languages. This is experimental, so don't check this option when parsing LTR languages!</li>
+						<li>Auto save mode: check auto save mode on the main window and paste your copied WhatLinksHere or LinkSearch results in the input textbox. Depending on your settings (see the <a href="/en/wikilist/docs/manual">manual</a>) the file will be saved without asking a file name.</li>
+						<li>Add your own wiki to the built-in LinkSearch tool: go to Preferences, add your project by pasting the base URL (for example, yourwebsite.com/wikidirectory or  https://wiki.archlinux.org) and click Add Project.</li>
+					</ul>
+					For example, if en.wikipedia.org/wiki/ would not be built-in, it would need to be added as wikipedia.org/wiki (or simply wikipedia.org) with LinkSearch code en. HTTPS websites are supported, but you need to include the protocol: https://wiki.archlinux.org.
+
+					<p>LinkSearch English Wikipedia: <a href="https://en.wikipedia.org/wiki/Special:LinkSearch">https://en.wikipedia.org/wiki/Special:LinkSearch</a><br>
+					WhatLinksHere English Wikipedia: <a href="https://en.wikipedia.org/wiki/Special:WhatLinksHere">https://en.wikipedia.org/wiki/Special:WhatLinksHere</a></p>
+
+					<h2>Language and project support</h2>
+					<p>WikiList is available in five languages: Dutch, English, French, German and Spanish. The selected language is remembered between different sessions. The language can be changed in your Preferences. You're welcome to submit a completely new or improved translation based on any supported language. Please get in touch to get the strings that need to be translated: computergeoffrey-@-zoho.com (remove -).
+					</p>
+					<p>
+					The internal language support for different languages is many times more extensive than the user interface languages. The language support depends on the source where the list comes from (WhatLinksHere, LinkSearch).</p>
+					<p>Following language codes are supported:<br />
+					ab, ace, af, ak, aln, am, an, ang (partially), ar, arc, arz, as, ast, avk, az, azb, ba, bar, bcc, bcl, be, be-tarask, bg, bho, bjn, bn, bpy, br, bs, bxr, ca, cdo, ce, ceb, ch (partially), ckb, crh-cyrl, crh-latn, cs (601), csb, cu, cv, cy, da, de, diq, dsb, dv, el, en, eo, es, et (825), eu, ext (partially), fa, fi, fo, fr, frp, fur, fy, ga, gag, gan, gan-hans (partially), gan-hant (partially), gd, gl, gn, got (partially), gu, gv, haw, he, hi, hif-latn, hr, hsb, ht, hu, hy (1249), ia, id, ie, ig, ilo, io, is, it, ja, jv, ka, kaa, kab, kbd-cyrl, kg (partially), khw (partially), kiu, kk-arab, kk-cyrl, kk-latn, kl, km, kn, ko, krc, ks-arab, ks-deva, ksh, ku-latn, kv, kw, ky, la, lad, lb, lbe, lez, lfn, li, lij, lmo, lo, lt, ltg, lv, lzz, mdf, mg, mhr, min, mk, ml, mn, mr, mrj, ms, mt, mwl, myv, mzn, nah, nap, nb, nds, nds-nl, ne, new, nl, nn, nrm (partially), nso, nv, oc, or, os, pa, pdc, pfl, pi, pl, pms, pnt, ps, pt, pt-br, qu, qug, rm, rmy, ro, ru, rue, rw (partially), sa, sah, sc, scn, sd, sdc, se, sgs, sh, si, sk, sl, sq, sr-ec, sr-el, srn, stq, su, sv, sw, szl, ta, te, tet, tg-cyrl, th, tk, tl, tly, tpi, tr, tt-cyrl, tt-latn, tyv, tzm, udm, ug-arab, uk, ur, uz, vec, vep, vi, vls, vmf, vo, vro, wa, war, wo, xal, yi, yo, yue, za, zea, zh, zh-hans, zh-hant, zh-tw (partially)
+					</p>
+					<div>Following projects are supported by default:
+					<ul>
+						<li>Wikipedia</li>
+						<li>Wiktionary</li>
+						<li>Wikiquote</li>
+						<li>Wikibooks</li>
+						<li>Wikisource</li>
+						<li>Wikispecies</li>
+						<li>Wikinews</li>
+						<li>Wikiversity</li>
+						<li>Wikivoyage</li>
+						<li>Commons</li>
+						<li>Wikidata</li>
+					</ul>
+					<p>Look at Extras to add your own project.</p>
+
+					<h2>Notes</h2>
+					<ul>
+						<li>When copying LinkSearch results from your web browser is limited to 500 items at once, unless you change the &amp;limit parameter to 5000 in your browsers address bar.</li>
+						<li>You can reset your settings by going to Preferences -> Advanced and clicking Reset defaults.</li>
+						<li>Most options take effect immediately.</li>
+						<li>WikiList might look ugly on GTK+ only systems. To change that, follow this guide: <a href="https://askubuntu.com/questions/22316/how-can-i-theme-my-qt-app-to-resemble-one-written-in-gtk">Askubuntu.com - How can I theme my Qt app to resemble one written in Gtk?</a></li>
+					</ul>
+				</div>
+			</section>
+		</div>
+		
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Bio</h5>
+						<p class="grey-text text-lighten-4">I am a passionate software developer living in Melsele, Belgium. Donations help to continue the projects above and are very welcome.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Donate using PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Donate using Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Quick links</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Sitemap</a></li>
+							<li><a class="white-text" href="/en/linux/">Linux (archive)</a></li>
+							<li><a class="white-text" href="/en/contact">Contact</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Keep in touch</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/en/license/">License</a>
+				</div>
+			</div>
+		</footer>
+
+	</body>
+</html>

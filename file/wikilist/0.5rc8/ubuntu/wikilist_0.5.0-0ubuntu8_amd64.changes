@@ -1,0 +1,101 @@
+Format: 1.8
+Date: Wed, 22 Oct 2014 12:00:00 +0000
+Source: wikilist
+Binary: wikilist
+Architecture: source all
+Version: 0.5.0-0ubuntu8
+Distribution: unstable
+Urgency: low
+Maintainer: Geoffrey De Belie <computergeoffrey@zoho.com>
+Changed-By: Geoffrey De Belie <computergeoffrey@zoho.com>
+Description: 
+ wikilist   - WikiList
+Changes: 
+ wikilist (0.5.0-0ubuntu8) unstable; urgency=low
+ .
+   * Fixes for WhatLinksHere
+   * Fix: don't initiate MakeList() when there is no input
+   * Fix: filter namespaces didn't work
+   * Fix: some parts aren't translated
+   * Fix: accents didn't work
+   * Fix to support more than 500 items in list
+   * Fix: save doesn't work
+   * Fix: allow to include http:// in search queries when using asterisks
+   * Fix: when unselecting deduplicate, sort also gets disabled
+   * Fix: no native build for Debian
+   * Fix: localisation for Wikipedia namespace in Preferences window
+   * Fix: tray icon prevents WikiList from closing
+   * Fix: forward slash not supported in LinkSearch queries
+   * Fix: tips do not change when language is switched
+   * Fix: crash on built-in sort algorithm when pressing tab
+   * Fix: crash caused by calling wrong form for de-duplication
+   * Fix: segmentation fault on close
+   * Fix: last item has a separator (deduplicate, make list)
+   * Fix: 301 Moved Permanently is now supported when adding projects
+   * Fix: don't add websites which have their API disabled
+   * Fix: last item in Perl deduplicate mode is double
+   * Fix: never count more items than input lines
+   * Fix: make counter more reliable with custom line separators
+   * Fix: support newline and tab separator properly for separator and parse options
+   * Fix: namespace tip now disappears when disabling tips
+   * Fix: prevent crash when domain name does not exist
+   * Added support for many Wikipedias when using LinkSearch
+   * Added support for many Wikipedias when using WhatLinksHere
+   * Added support for ZEUS mode on nlwiki
+   * Added support for FTP and HTTPS queries when using LinkSearch
+   * Added support for HTTPS wikis
+   * Added support for redirect from HTTP to HTTPS wikis
+   * Added option to choose which language version to use with built-in LinkSearch
+   * Added question to set the project language for built-in LinkSearch when changing languages
+   * Added experimental support for RTL languages as input when using WhatLinksHere
+   * Added menu bar and about window
+   * Added CTRL+Q shortcut to exit, CTRL+N to clear list, F12 to open Preferences
+   * Added double click on output for save
+   * Added error message for invalid query
+   * Added support to remember some settings like the selected UI language
+   * Added exclude keywords (you can use the delete and enter/return keys on your keyboard)
+   * Added debug mode (CTRL+D) with dynamic resize and API output
+   * Added option to use asterisks for output lists
+   * Added progress bar
+   * Added support for XDG Base Directory Specification
+   * Added paste special for CSV files and quicker parsing
+   * Added tips to guide the beginning user. You can disable these tips.
+   * Added optional tray icon with language selection
+   * Added de-duplication mode which does not require sort (depends on Perl, fallback mode with sort is still implemented)
+   * Added button to restore default settings
+   * Added authors to about window
+   * Added option to remember debug information between restarts
+   * Added option to hide sidebar
+   * Added option to change project from the sidebar
+   * Added option to add project from the sidebar (use Enter or Return)
+   * Added shortcut (Shift+Delete) to remove project from the sidebar
+   * Added search limit option (by default 7500 items)
+   * Added option to clear or save debug logs
+   * Added replacement table in preferences, remembers between sessions
+   * Add automated tests
+   * Change: Custom projects are remembered on next launch
+   * Change: About window now uses tabstrip
+   * Change: Preferences are now in an iconpanel
+   * Change: You can now resize the main window - the contents will adjust to the width and height
+   * Change: Exclude te beoordelen/te verwijderen/MediaWiki:
+   * Change: Code cleanup / restructure
+   * Change: Performance improvements
+   * Change: don't call Preferences window at startup
+   * Change: prevent MakeList from being executed at startup
+   * Change: prevent Deduplicate from being executed at startup if enabled
+   * Change: translated code comments and code to English
+   * Change: copyright notice updated
+   * Change: specific Ubuntu package
+   * Known issue: interface is not fully translated
+Checksums-Sha1: 
+ be69c8170fdbb2074266a40af68e94d93c04b49c 1446 wikilist_0.5.0-0ubuntu8.dsc
+ 6aebbe1fe8d148d1f5c8a3c54868e4fdae1cb1c7 3842 wikilist_0.5.0-0ubuntu8.diff.gz
+ df9b029a498dfe0d2e478905260221aefac7c601 205666 wikilist_0.5.0-0ubuntu8_all.deb
+Checksums-Sha256: 
+ d9e2e8e1c701c0f16bd0766dccf0a0508a1046c0b53401c8bce44869de2e4662 1446 wikilist_0.5.0-0ubuntu8.dsc
+ e595124ea4dc5ac598ca3d65f2f2463b08283229a0fe358199e2756da42df41c 3842 wikilist_0.5.0-0ubuntu8.diff.gz
+ 09edcf2d4a72ab242b1bf8a6959b1d8fd92a4c930c1547320fb55ed80f1f5800 205666 wikilist_0.5.0-0ubuntu8_all.deb
+Files: 
+ 0a4169b3616979f06fb7e951a0cc4a40 1446 contrib/editors optional wikilist_0.5.0-0ubuntu8.dsc
+ 358f92d9310faa78c3da69034834ab75 3842 contrib/editors optional wikilist_0.5.0-0ubuntu8.diff.gz
+ 6a9a2d01fbcf3d020e58d227cbe336c6 205666 contrib/editors optional wikilist_0.5.0-0ubuntu8_all.deb

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="af">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - sagteware om artikellyste te maak vir Wikipedia" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, computergeoffrey, smile, Geoffrey Deb, Geoffry De Belie, wikilist">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/af/" class="brand-logo">
+					Geoffrey De Belie <small>Passie vir tegnologie</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/af/">Home</a></li>
+					<li><a href="/af/wikipedia/">Wikipedia</a></li>
+					<li><a href="/af/media/">In die media</a></li>
+					<li><a href="/af/kontak/">Contact</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/af/">Home</a></li>
+					<li><a href="/af/wikipedia/">Wikipedia</a></li>
+					<li><a href="/af/media/">In die media</a></li>
+					<li><a href="/af/kontak/">Contact</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Kieslys oopmaak" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Wysig taal"><img src="../../img/language.svg" alt="Wysig taal" width="35" height="35" /></a>
+			</div>
+		</nav>
+
+		<div id="content" class="container">
+			<section id="intro" class="row">
+				<div class="col s3">
+					<!-- WikiList sidebar -->
+					<ul>
+						<li><span class="titleul">Laai af:</span>
+							<ul>
+								<li><a href="/file/wikilist/0.5rc9/autotools/WikiList-0.5.0.tar.gz">Autotools</a></li>
+								<li><a href="/file/wikilist/0.5rc9/debian/wikilist_0.5.0-9_all.deb">Debian</a></li>
+								<li><a href="/file/wikilist/0.5rc9/fedora/wikilist-0.5.0-9.noarch.rpm">Fedora</a></li>
+								<li><a href="/file/wikilist/0.5rc9/mageia/wikilist-0.5.0-9mga.noarch.rpm">Mageia</a></li>
+								<li><a href="/file/wikilist/0.5rc9/mandriva/wikilist-0.5.0-9mdv.noarch.rpm">Mandriva</a></li>
+								<li><a href="/file/wikilist/0.5rc9/slackware/wikilist-0.5.0-noarch-9.tgz">Slackware</a></li>
+								<li><a href="/file/wikilist/0.5rc9/suse/wikilist-0.5.0-9suse.noarch.rpm">SUSE</a></li>
+								<li><a href="/file/wikilist/0.5rc9/ubuntu/wikilist_0.5.0-0ubuntu9_all.deb">Ubuntu</a></li>
+							</ul>
+						</li>
+						<li><span class="titleul">Dokumentasie</span>
+							<ul>
+								<li><a href="/en/wikilist/docs/installation/">Installasie-instrukties (Engels)</a></li>
+								<li><a href="/en/wikilist/docs/manual">Handleiding (Engels)</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="col s9">
+					<h2>WikiList</h2>
+						<div>
+						<a href="/img/wikilist/WikiList-mainwindow.png"><img src="/img/wikilist/WikiList-mainwindow-thumb.png" alt="WikiList hoofdskerm" style="float: right;" /></a>
+						<p><strong>U kan dit in Nederlands lees. Die Afrikaanse vertaling is nog nie gedoen nie.</strong></p>
+						
+					<p>WikiList is een programma dat resultaatlijsten genereert op basis van bronlijsten. Deze bronlijsten kunnen verkregen worden uit LinkSearch- of WhatLinksHere-resultaten (waarbij het dan een lijst van wiki-artikelen betreft), maar kunnen evengoed een generieke lijst betreffen (een opsomming). De resultaatlijst kan opgeslagen worden als platte tekst, wat het geschikt maakt om te importeren in AutoWikiBrowser en andere programma's. WikiList is oorspronkelijk gemaakt voor Wikipedia, maar werkt ook grotendeels op andere MediaWiki-wikis.</p>
+
+					<p>De bronlijsten plakt u in het bovenste tekstvak. Deze kunt u verkrijgen door de resultaten van LinkSearch (Speciaal:VerwijzingenZoeken) of WhatLinksHere (Speciaal:VerwijzingenNaarHier) te kopi&euml;ren uit een wiki (bijvoorbeeld Wikipedia). De resultaatlijst verschijnt in het onderste tekstvak. Met behulp van filters (zwarte lijst, naamruimtefilters) en verwerkingsopties kan het resultaat gewijzigd worden.</p>
+					<p>Tip: via de ingebouwde LinkSearch-functie kunt u rechtstreeks zoeken zonder het resultaat manueel te moeten kopi&euml;ren naar WikiList. Ook kunt u hiermee alle items in uit grote lijsten (>5000 items) in &eacute;&eacute;n keer opvragen (in plaats van deze allemaal manueel te moeten kopi&euml;ren).</p>
+						</div>
+						<h2>Laai af</h2>
+						<div>
+						<ul>
+							<li><a href="/file/wikilist/0.5/">Linux</a></li>
+							<li>Windows (in ontwikkeling)</li>
+						</ul>
+						</div>
+						<h2>Functies</h2>
+						WikiList beschikt over veel verschillende functies.
+						<ul>
+							<li>Bronlijsten importeren uit WhatLinksHere, LinkSearch, CSV-bestanden en platte tekst</li>
+							<li>LinkSearch-zoekopdrachten vanuit WikiList. Een zoekopdracht kan beginnen met een sterretje en kan een deel van een website of een volledige website zijn. Ondersteunde protocollen zijn HTTP (standaard), HTTPS en FTP.</li>
+							<li>Woorden aan de zwarte lijst toevoegen. Regels die deze woorden bevatten worden niet opgenomen in de lijst.</li>
+							<li>Naamruimten filteren. Standaard worden alle naamruimten behalve de hoofdnaamruimte gefilterd uit de lijst. Met eenvoudige vinkjes in de zijbalk kan u dit aanpassen. Naamruimten die aangevinkt zijn, worden opgenomen in de resultaatlijst.</li>
+							<li>Zwarte lijst (Voorkeuren -> Sleutelwoorden) om bepaalde woorden uit de resultaatlijst te filteren.</li>
+							<li>Scheidingsteken instellen via Voorkeuren: nieuwe lijn, komma, punt, aangepast scheidingsteken</li>
+							<li>Tekens aan elke lijn toevoegen via Voorkeuren: sterretjes, vierkante haken en/of spaties</li>
+							<li>De resulterende lijst opslaan als tekstbestand via Bestand -> Opslaan, knop Bewaren (CTRL+S).</li>
+							<li>Speciaal plakken: de invoerlijst splitsen op een specifiek scheidingsteken zoals een komma of spatie (CTRL+SHIFT+V)</li>
+							<li>Snelle modus: kopieer de bronlijst in het bovenste tekstvak. Zodra het verwerken voltooid is, krijgt u een venster om de WikiList-lijst op te slaan. Gewenste opties (naamruimten, sterretjes en/of haken, zwarte lijst) moeten ingesteld worden voor het plakken bij het gebruik van de snelle modus.</li>
+							<li>Ondersteuning voor talen die van rechts naar links geschreven worden (Right-to-left, RTL). Uitgebreide (experimentele) ondersteuning kunt u aanvinken in de Voorkeuren. Schakel deze functie niet in wanneer u enkel westerse (LTR) talen gebruikt.</li>
+						</ul>
+
+						<h2>Sneltoetsen</h2>
+						<table>
+							<tr><th>Functie</th><th>Linux</th><th>Windows</th>
+							<tr><td>Lijst opslaan</td><td>CTRL+S</td><td>CTRL+S</td></tr>
+							<tr><td>Alles selecteren</td><td>CTRL+A</td><td>CTRL+A</td></tr>		
+							<tr><td>Knippen</td><td>CTRL+X</td><td>CTRL+X</td>	
+							<tr><td>Kopi&euml;ren</td><td>CTRL+C</td><td>CTRL+C</td></tr>
+							<tr><td>Plakken</td><td>CTRL+V</td><td>CTRL+V</td>
+							<tr><td>Speciaal plakken</td><td>CTRL+SHIFT+V</td><td>N.v.t.</td>
+							<tr><td>Lijst leegmaken</td><td>CTRL+N</td><td>?</td></tr>
+							<tr><td>Lijst maken</td><td>CTRL+M</td><td>?</td></tr>
+							<tr><td>Lijst openen</td><td>CTRL+O</td><td>N.v.t.</td></tr>
+							<tr><td>Voorkeuren</td><td>F12</td><td>?</td></tr>
+							<tr><td>Debuggen</td><td>CTRL+D</td><td>N.v.t.</td></tr>
+							<tr><td>Afsluiten</td><td>CTRL+Q / ALT+F4</td><td>ALT+F4</td></tr>
+						</table>
+
+						<h2>Taal- en projectondersteuning</h2>
+						<p>WikiList beschikbaar in vier talen: Nederlands, Engels, Frans en Duits. De geselecteerde taal wordt onthouden tussen verschillende sessies. De taal kan veranderd worden bij de Voorkeuren.
+					</p>
+					<p>
+					De interne taalondersteuning voor de verschillende talen is echter veel uitgebreider dan de weergavetalen. Dit hangt af van de bron waaruit de lijst komt (WhatLinksHere, LinkSearch).</p>
+					<p>Volgende taalcodes worden ondersteund:<br />
+					ab, ace, af, ak, aln, am, an, ang (deels), ar, arc, arz, as, ast, avk, az, azb, ba, bar, bcc, bcl, be, be-tarask, bg, bho, bjn, bn, bpy, br, bs, bxr, ca, cdo, ce, ceb, ch (deels), ckb, crh-cyrl, crh-latn, cs (601), csb, cu, cv, cy, da, de, diq, dsb, dv, el, en, eo, es, et (825), eu, ext (deels), fa, fi, fo, fr, frp, fur, fy, ga, gag, gan, gan-hans (deels), gan-hant (deels), gd, gl, gn, got (deels), gu, gv, haw, he, hi, hif-latn, hr, hsb, ht, hu, hy (1249), ia, id, ie, ig, ilo, io, is, it, ja, jv, ka, kaa, kab, kbd-cyrl, kg (deels), khw (deels), kiu, kk-arab, kk-cyrl, kk-latn, kl, km, kn, ko, krc, ks-arab, ks-deva, ksh, ku-latn, kv, kw, ky, la, lad, lb, lbe, lez, lfn, li, lij, lmo, lo, lt, ltg, lv, lzz, mdf, mg, mhr, min, mk, ml, mn, mr, mrj, ms, mt, mwl, myv, mzn, nah, nap, nb, nds, nds-nl, ne, new, nl, nn, nrm (deels), nso, nv, oc, or, os, pa, pdc, pfl, pi, pl, pms, pnt, ps, pt, pt-br, qu, qug, rm, rmy, ro, ru, rue, rw (deels), sa, sah, sc, scn, sd, sdc, se, sgs, sh, si, sk, sl, sq, sr-ec, sr-el, srn, stq, su, sv, sw, szl, ta, te, tet, tg-cyrl, th, tk, tl, tly, tpi, tr, tt-cyrl, tt-latn, tyv, tzm, udm, ug-arab, uk, ur, uz, vec, vep, vi, vls, vmf, vo, vro, wa, war, wo, xal, yi, yo, yue, za, zea, zh, zh-hans, zh-hant, zh-tw (deels)
+					</p>
+					<div>Wikipedia is het standaardproject. Volgende projecten zijn ingebouwd: Wikipedia, Wiktionary, Wikiquote, Wikibooks, Wikisource, Wikispecies, Wikinews, Wikiversity, Wikivoyage, Commons, Wikidata.
+					<p>Ondersteuning voor andere projecten kunt u toevoegen via de voorkeuren (F12). Het veranderen van het project heeft gevolgen voor de ingebouwde LinkSearch-functie, de weergave van de Project-naamruimte (bij de filteropties in de zijbalk) en op de functionaliteit van de projectnaamruimtefilter.</p>
+					</div>
+					<h2>Beperkings</h2>
+					<ul>
+						<li>Het kopiëren van LinkSearch-resultaten vanuit uw webbrowser kan maar per 500 items, tenzij u de &amp;limit-parameter verandert naar 5000 in uw locatiebalk.</li>
+						<li>Het verwerken van lijnen kan opmerkelijk langer duren wanneer de lijst meer dan 10.000 items bevat. Met veel geduld kunnen er zelfs 800.000 lijnen worden verwerkt.</li>
+					</ul>
+					</div>
+				</div>
+			</section>
+		</div>
+	
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Bio</h5>
+						<p class="grey-text text-lighten-4">Ek is 'n gepassioneerde sagteware developer woonagtig in Melsele, België. Skenkings helpe die projekte bo verdergaan en word baie waardeer.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Skenk met PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Skenk met Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Vinnige skakels</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Sitemap</a></li>
+							<li><a class="white-text" href="/af/linux/">Linux (argief)</a></li>
+							<li><a class="white-text" href="/af/kontak">Kontak</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Bly in kontak</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/af/lisensie/">licensie</a>
+				</div>
+			</div>
+		</footer>
+		
+	</body>
+</html>

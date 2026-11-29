@@ -1,0 +1,5 @@
+gdiplus.dll
+icon_mspaint.png
+mfc42u.dll
+mspaint.desktop
+mspaint.exe

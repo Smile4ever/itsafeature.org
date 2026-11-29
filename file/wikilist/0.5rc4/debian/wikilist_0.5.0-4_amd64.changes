@@ -1,0 +1,28 @@
+Format: 1.8
+Date: Sun, 26 Jan 2014 12:00:00 +0000
+Source: wikilist
+Binary: wikilist
+Architecture: source all
+Version: 0.5.0-4
+Distribution: unstable
+Urgency: low
+Maintainer: Geoffrey De Belie <computergeoffrey@zoho.com>
+Changed-By: Geoffrey De Belie <computergeoffrey@zoho.com>
+Description: 
+ wikilist   - WikiList
+Changes: 
+ wikilist (0.5.0-4) unstable; urgency=low
+ .
+   * New release version
+Checksums-Sha1: 
+ 8bad107fb19ebd02e92537b098fd5b3a4cb03ba3 1427 wikilist_0.5.0-4.dsc
+ da2b700a359cc5e4bd94f9d3ff6a7a77f1959b23 4219 wikilist_0.5.0-4.diff.gz
+ 7c647d8e3b6821cbe3e487592653922798fd579d 196554 wikilist_0.5.0-4_all.deb
+Checksums-Sha256: 
+ cde3e877a8aa5a7765c7703502a59d4341dfcac9281373aa2d9f4e62cc094636 1427 wikilist_0.5.0-4.dsc
+ 62a084550afe07aa9e38db8c173aba739392e52fdf28b7ca1be9904be215a4d2 4219 wikilist_0.5.0-4.diff.gz
+ f54b71c8a938c9e7b7e98da663a8bd047783e109dfd77a19704a67d8d205b54f 196554 wikilist_0.5.0-4_all.deb
+Files: 
+ aa2026a90166facb46f6b1a7c7183a7b 1427 contrib/editors optional wikilist_0.5.0-4.dsc
+ 22e4af38fefe8d1fea41d996ffc6a4be 4219 contrib/editors optional wikilist_0.5.0-4.diff.gz
+ e0b8bce9491ea2761f5c2dfe6b42ca97 196554 contrib/editors optional wikilist_0.5.0-4_all.deb

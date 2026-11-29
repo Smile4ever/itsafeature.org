@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - una herramienta para generar listas para Wikipedia" />
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, Its a feature, computergeoffrey, smile">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList - Instalación | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/es/" class="brand-logo">
+					Geoffrey De Belie <small>Pasión por la tecnología</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/es/">Inicio</a></li>
+					<li><a href="/es/wikipedia/">Wikipedia</a></li>
+					<li><a href="/es/media/">En los medios</a></li>
+					<li><a href="/es/contact/">Contacto</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/es/">Inicio</a></li>
+					<li><a href="/es/wikipedia/">Wikipedia</a></li>
+					<li><a href="/es/media/">En los medios</a></li>
+					<li><a href="/es/contact/">Contacto</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Abrir menú" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Cambiar idioma"><img src="../../img/language.svg" alt="Cambiar idioma" width="35" height="35" /></a>
+			</div>
+		</nav>
+		<div id="content" class="container doc">
+<h1>Instalación de WikiList</h1>
+<p class="page-lead">Esta guía de instalación se escribió para WikiList 0.5. &copy; 2014 Geoffrey De Belie</p>
+
+<h2>Requisitos y dependencias</h2>
+Necesitas:
+<ul>
+<li>gambas3-ide (>=3.5.1) gambas3-gb-args (>=3.5.1) gambas3-gb-libxml (>=3.5.1) gambas3-gb-net (>=3.5.1) gambas3-gb-net-curl (>=3.5.1)</li>
+</ul>
+
+Quizás quieras instalar:
+<ul>
+<li>perl (modo mejorado de eliminación de duplicados)</li>
+<li>awk (alternativa a pidof y se usa para probar funciones)</li>
+</ul>
+
+Necesitarás pgrep, pidof o ps + awk. Probablemente ya tienes uno de ellos.
+
+<h2>Instalación</h2>
+El procedimiento de instalación depende del sistema operativo que uses.
+
+<h3>Linux</h3>
+<p>Este script puede instalar Gambas automáticamente si usas Arch Linux, Debian (>=7), Ubuntu (>= 12.04) o Linux Mint (>=13). Si no cumples estos requisitos, instala primero Gambas y ejecuta este script después.</p>
+
+Para instalar WikiList, ejecuta estos comandos como root:
+<ul>
+	<li>wget -N http://hugsmile.eu/file/wikilist/installwikilist.sh</li>
+	<li>bash installwikilist.sh</li>
+</ul>
+Si no tienes bash, usa sh installwikilist.sh. Bash solo es necesario para Debian y sus derivados.
+
+<h3>Ubuntu/Linux Mint</h3>
+Puedes instalar Gambas 3.5.1+ y WikiList ejecutando estos comandos:
+<ul>
+	<li>sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get update</li>
+	<!--<li>sudo apt-get install gambas3-runtime</li>-->
+	<li>sudo dpkg -i Downloads/wikilist*.deb</li>
+	<li>sudo apt-get -f install</li>
+</ul>
+No necesitas el primer paso si usas Ubuntu 14.10 o superior.
+
+<h3>Debian</h3>
+Debian 7 no tiene paquetes recientes de Gambas. Para instalar WikiList, ejecuta estos comandos como root:
+	<ul>
+		<li>echo "deb http://ppa.launchpad.net/nemh/gambas3/ubuntu saucy main">>/etc/apt/sources.list.d/gambasppasid.list && sudo echo "deb http://ftp.debian.org/debian sid main" >> /etc/apt/sources.list.d/gambasppasid.list && sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 73C62A1B && sudo apt-get update</li>
+		<li>apt-get install libc6 libffi6 gambas3-runtime</li>
+		<li>dpkg -i Downloads/wikilist*.deb</li>
+		<li>apt-get -f install</li>
+		<li>rm /etc/apt/sources.list.d/gambasppasid.list && sudo apt-get update</li>
+	</ul>
+En Debian 8 puedes simplificarlo así:
+	<ul>
+		<li>apt-get install gambas3-runtime</li>
+		<li>dpkg -i Downloads/wikilist*.deb</li>
+		<li>apt-get -f install</li>
+	</ul>
+<h3>Fedora</h3>
+Descarga el archivo RPM y haz doble clic en él. Introduce tu contraseña cuando se te pida: ¡WikiList ya está instalado!
+<h3>Slackware</h3>
+<!-- https://www.slackware.com/~mrgoblin/slackwaretools.php -->
+	<ul>
+		<li>installpkg wikilist.tgz</li>
+	</ul>
+<h3>Mageia 4</h3>
+Para instalar WikiList en Mageia 4, sigue estos pasos:
+	<ul>
+		<li>Abre el gestor de paquetes, busca e instala gambas3-ide</li>
+		<li>Abre una terminal y ve a la carpeta donde guardaste el paquete rpm. Por ejemplo: cd ~/Downloads</li>
+		<li>Escribe su para obtener acceso de root</li>
+		<li>Escribe urpmi wikilist*.rpm (no escribas *, sino pulsa Tab, así se completa la versión correcta)</li>
+		<li>Confirma todas las instalaciones de paquetes. Aparecerá un error de postinstalación, pero no afecta al funcionamiento de WikiList.</li>
+	</ul>
+Se probó en Mageia 4, versión KDE, pero también debería funcionar en la edición GNOME.
+
+<h3>Mageia 3 y anteriores / Mandriva</h3>
+Hay paquetes para Mageia y Mandriva. Sin embargo, tendrás que compilar Gambas tú mismo, ya que la versión incluida en Mageia/Mandriva es demasiado antigua (WikiList necesita Gambas 3.5.1+). Consulta <a href="https://gambaswiki.org/wiki/install/mageia">https://gambasdoc.org/help/install/mageia</a> o <a href="https://gambaswiki.org/wiki/install/mandriva">https://gambasdoc.org/help/install/mandriva</a> para ver cómo compilar Gambas. Además necesitarás gcc-g++ y svn, que se pueden instalar con urpmi.
+
+<h3>SUSE</h3>
+Para instalar WikiList en OpenSUSE, instala primero gambas3-runtime:
+	<ul>
+		<li>Para OpenSUSE 13.1, descarga <a
+		href="https://software.opensuse.org/ymp/home:munix9:gambas/openSUSE_13.1/gambas3-gb-libxml.ymp?base=openSUSE%3A13.1&amp;query=gambas3-gb-libxml">este archivo YMP</a></li>
+		<li>Para otras versiones de OpenSUSE, <a
+		href="https://software.opensuse.org/download.html?project=Education&amp;package=gambas3">haz clic aquí</a> para obtener otros archivos YMP o instrucciones para la línea de comandos (ver abajo).</li>
+	</ul>
+También puedes usar la línea de comandos como root para instalar gambas3-runtime. Sustituye openSUSE_Factory por tu versión de OpenSUSE, por ejemplo openSUSE_13.1 (si no lo haces, seguirá funcionando).
+	<ol>
+		<li>zypper addrepo http://download.opensuse.org/repositories/Education/openSUSE_Factory/Education.repo</li>
+		<li>zypper refresh</li>
+		<li>Responde t o a a la pregunta: Do you want to reject the key, trust temporarily, or trust always? [r/t/a/? shows all options] (r): t</li>
+		<li>zypper install --no-confirm gambas3-runtime</li>
+	</ol>
+También puedes hacerlo de forma gráfica:<br>
+Inicia YaST2, selecciona Repositorios de software y marca el repositorio "openSUSE-Education Updates". Haz clic en activar e inicia la Gestión de software de YaST para instalar gambas3.
+
+<p>Después de instalar gambas3-runtime, descarga e instala el archivo RPM de WikiList para OpenSUSE, que encontrarás en la <a href="/es/wikilist/">página de WikiList</a>.</p>
+
+<h3>Windows</h3>
+No hay versión para Windows.
+		</div>
+
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Biografía</h5>
+						<p class="grey-text text-lighten-4">Soy un desarrollador de software apasionado que vive en Melsele, Bélgica. Las donaciones ayudan a continuar los proyectos de arriba y son muy bienvenidas.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Donar con PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Donar con Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Enlaces rápidos</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Mapa del sitio</a></li>
+							<li><a class="white-text" href="/es/linux/">Linux (archivo)</a></li>
+							<li><a class="white-text" href="/es/contact/">Contacto</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Sigamos en contacto</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/es/license/">Licencia</a>
+				</div>
+			</div>
+		</footer>
+
+	</body>
+</html>

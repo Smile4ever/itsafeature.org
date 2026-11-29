@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="description" content="WikiList - una herramienta para generar listas para Wikipedia" />
+		<meta name="keywords" content="Geoffrey De Belie, Geoffrey Db, Smile4ever, Its a feature, computergeoffrey, smile">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="icon" href="/favicon.ico" sizes="32x32">
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<script src="/menu.js"></script>
+		<title>WikiList | Geoffrey De Belie</title>
+	</head>
+	<body>
+		<nav class="light-blue lighten-1">
+			<div class="nav-wrapper container">
+				<a id="logo-container" href="/es/" class="brand-logo">
+					Geoffrey De Belie <small>Pasión por la tecnología</small>
+				</a>
+				<ul class="right hide-on-med-and-down">
+					<li><a href="/es/">Inicio</a></li>
+					<li><a href="/es/wikipedia/">Wikipedia</a></li>
+					<li><a href="/es/media/">En los medios</a></li>
+					<li><a href="/es/contact/">Contacto</a></li>
+				</ul>			
+
+				<ul id="nav-mobile" class="sidenav">
+					<li><a href="/es/">Inicio</a></li>
+					<li><a href="/es/wikipedia/">Wikipedia</a></li>
+					<li><a href="/es/media/">En los medios</a></li>
+					<li><a href="/es/contact/">Contacto</a></li>
+				</ul>
+				<button type="button" class="sidenav-trigger" aria-label="Abrir menú" aria-controls="nav-mobile" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+			</div>
+			<div id="language-switcher">
+				<a href="/language-switcher" title="Cambiar idioma"><img src="../../img/language.svg" alt="Cambiar idioma" width="35" height="35" /></a>
+			</div>
+		</nav>
+		<div id="content" class="container">
+			<section id="intro" class="row">
+				<div class="col s3">
+					<!-- WikiList sidebar -->
+					<ul>
+						<li><span class="titleul">Descargar:</span>
+							<ul>
+								<li><a href="/file/wikilist/0.5rc9/autotools/WikiList-0.5.0.tar.gz">Autotools</a></li>
+								<li><a href="/file/wikilist/0.5rc9/debian/wikilist_0.5.0-9_all.deb">Debian</a></li>
+								<li><a href="/file/wikilist/0.5rc9/fedora/wikilist-0.5.0-9.noarch.rpm">Fedora</a></li>
+								<li><a href="/file/wikilist/0.5rc9/mageia/wikilist-0.5.0-9mga.noarch.rpm">Mageia</a></li>
+								<li><a href="/file/wikilist/0.5rc9/mandriva/wikilist-0.5.0-9mdv.noarch.rpm">Mandriva</a></li>
+								<li><a href="/file/wikilist/0.5rc9/slackware/wikilist-0.5.0-noarch-9.tgz">Slackware</a></li>
+								<li><a href="/file/wikilist/0.5rc9/suse/wikilist-0.5.0-9suse.noarch.rpm">SUSE</a></li>
+								<li><a href="/file/wikilist/0.5rc9/ubuntu/wikilist_0.5.0-0ubuntu9_all.deb">Ubuntu</a></li>
+							</ul>
+						</li>
+						<li><span class="titleul">Documentación</span>
+							<ul>
+								<li><a href="/es/wikilist/docs/installation/">Instrucciones de instalación</a></li>
+								<li><a href="/es/wikilist/docs/manual/">Manual</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="col s9">
+					<h2>WikiList - transformador de listas</h2>
+
+					<a href="/img/wikilist/WikiList-mainwindow.png"><img src="/img/wikilist/WikiList-mainwindow-thumb.png" alt="Ventana principal de WikiList" style="float: right;" /></a>
+					<p>WikiList es un programa que crea listas a partir de resultados de LinkSearch o Lo que enlaza aquí (WhatLinksHere). Puede exportar la lista a texto plano, de modo que se puede importar en AutoWikiBrowser, entre otras herramientas, para seguir trabajando con ella. WikiList se creó para Wikipedia, pero también debería funcionar con otros wikis basados en el software MediaWiki.</p>
+					Posibles usos:
+					<ul>
+						<li>Hacer una lista de todas las páginas afectadas por bots de spam (buscando *.com, por ejemplo)</li>
+						<li>Transformar una lista a otro formato (de CSV a texto, añadir separadores)</li>
+					</ul>
+
+					<h2>Funciones</h2>
+					WikiList tiene muchas funciones diferentes.
+					<ul>
+						<li>Ajustar la salida de la lista: añadir asteriscos, corchetes o espacios a una línea</li>
+						<li>Importar listas de origen desde Lo que enlaza aquí y LinkSearch</li>
+						<li>LinkSearch integrado. Busca con LinkSearch en cualquier sitio MediaWiki desde WikiList.</li>
+						<li>Añadir palabras a una lista negra. Las líneas que contienen una de estas palabras se excluyen de la lista.</li>
+						<li>Filtrar espacios de nombres. Por defecto se filtran todos los espacios de nombres excepto el principal (artículos). Puedes cambiarlo marcando los espacios de nombres que quieres incluir.</li>
+						<li>Importar una lista desde un archivo de texto (texto plano o CSV)</li>
+						<li>Exportar la lista resultante a un archivo de texto</li>
+						<li>Modo rápido: guardar inmediatamente</li>
+						<li>Recordar la configuración</li>
+						<li>Consejos</li>
+					</ul>
+
+					<h2>Guía de inicio rápido</h2>
+					<p>WikiList está diseñado para convertir resultados de Lo que enlaza aquí o LinkSearch en una lista de nombres de artículos.</p>
+					<h3>Uso básico - ¿qué es LinkSearch/Lo que enlaza aquí?</h3>
+					<p>Con LinkSearch puedes listar los nombres de artículos o páginas que enlazan a un sitio web concreto. La consulta de LinkSearch puede ser un sitio web o parte de una URL. Una consulta puede empezar con un asterisco y admite HTTP, HTTPS y FTP.</p>
+					<p>Con Lo que enlaza aquí puedes listar los nombres de artículos que enlazan a una página concreta o que transcluyen una plantilla.</p>
+					<h3>Uso básico - importar listas copiándolas</h3>
+					<p>Copia resultados de LinkSearch o Lo que enlaza aquí desde Wikipedia u otro sitio MediaWiki. Los encontrarás navegando (usa el campo de búsqueda del sitio web) a https://website.org/wiki/Special:LinkSearch o https://website.org/wiki/Special:WhatLinksHere. En cuanto pegues los elementos copiados, los resultados aparecerán en el cuadro de texto inferior.</p>
+					<h3>Uso básico - importar listas con el LinkSearch integrado</h3>
+					<p>Otra forma de usar WikiList es con el LinkSearch integrado. Escribe tu consulta y pulsa Intro para ver los resultados. El LinkSearch integrado puede tardar un poco en cargar y procesar los resultados. El tiempo de espera medio va de 1 a 15 segundos.</p>
+					<h3>Uso básico - importar listas desde el disco</h3>
+					<p>En WikiList 0.5 puedes importar archivos CSV. Usa Archivo -> Abrir o pulsa CTRL+O, elige tu archivo, selecciona el delimitador correcto y haz clic en pegar. También se pueden importar archivos TXT. En los archivos TXT, los valores deben ir separados por un salto de línea.</p>
+					<h3>Uso básico - exportar listas</h3>
+					<p>Las listas generadas se pueden copiar del cuadro de texto de salida o guardar como archivo de texto haciendo doble clic en el cuadro de salida, pulsando CTRL+S o pulsando el botón Guardar. Al usar la función Guardar, se te pedirá un nombre y una ubicación para el archivo de texto plano.</p>
+					<h3>Cambiar la salida</h3>
+					<p>Puedes cambiar los resultados así:</p>
+					<ul>
+						<li>Filtrar por espacio de nombres: selecciona los espacios de nombres que quieres incluir (Ayuda, Usuario, Discusión) en la lista resultante. Por defecto se excluyen todos los espacios de nombres que aparecen a la derecha.</li>
+						<li>Eliminar duplicados: marca la casilla <em>Sin duplicados</em> para ver solo elementos únicos. En Preferencias -> Avanzado puedes ajustar el modo de eliminación de duplicados. Para la mejor experiencia, asegúrate de tener Perl instalado. Si no, se activará automáticamente la ordenación. La configuración por defecto está bien.</li>
+						<li>Ventana de preferencias - Palabras clave: escribe una palabra y haz clic en añadir (o pulsa Intro). Cada línea que contenga la palabra clave se excluye ahora de la lista resultante (= lista negra). Para quitar una palabra clave, haz clic en ella y pulsa suprimir (en el teclado o con el botón).</li>
+						<li>Ventana de preferencias - Opciones de procesamiento: marca o desmarca una opción para ver el resultado.</li>
+					</ul>
+					Puedes guardar los resultados como archivo de texto con el botón <em>Guardar</em>. También puedes copiar los resultados del cuadro de texto inferior.
+
+					<h3>Extras</h3>
+					<ul>
+						<li>Cambiar el idioma: haz clic en Preferencias y selecciona el idioma que quieres usar. Esto no afecta a la versión de idioma usada en la herramienta LinkSearch integrada (que puedes cambiar debajo del ajuste de idioma, o simplemente haz clic en sí cuando te pregunte si quieres cambiar el código de LinkSearch).</li>
+						<li>Soporte RTL: hay soporte RTL básico integrado. Se puede ampliar seleccionando Forzar (experimental) en Preferencias -> Avanzado. Esto activa el filtrado RTL para todos los idiomas RTL. Es experimental, así que no marques esta opción al procesar idiomas LTR.</li>
+						<li>Modo de guardado automático: marca el modo de guardado automático en la ventana principal y pega los resultados copiados de Lo que enlaza aquí o LinkSearch en el cuadro de entrada. Según tu configuración (consulta el <a href="/es/wikilist/docs/manual/">manual</a>), el archivo se guardará sin pedir un nombre.</li>
+						<li>Añadir tu propio wiki a la herramienta LinkSearch integrada: ve a Preferencias, añade tu proyecto pegando la URL base (por ejemplo, tusitioweb.com/directoriowiki o https://wiki.archlinux.org) y haz clic en Añadir proyecto.</li>
+					</ul>
+					Por ejemplo, si en.wikipedia.org/wiki/ no estuviera integrado, habría que añadirlo como wikipedia.org/wiki (o simplemente wikipedia.org) con el código de LinkSearch en. Los sitios HTTPS son compatibles, pero debes incluir el protocolo: https://wiki.archlinux.org.
+
+					<p>LinkSearch en la Wikipedia en inglés: <a href="https://en.wikipedia.org/wiki/Special:LinkSearch">https://en.wikipedia.org/wiki/Special:LinkSearch</a><br>
+					Lo que enlaza aquí en la Wikipedia en inglés: <a href="https://en.wikipedia.org/wiki/Special:WhatLinksHere">https://en.wikipedia.org/wiki/Special:WhatLinksHere</a></p>
+
+					<h2>Idiomas y proyectos compatibles</h2>
+					<p>WikiList está disponible en cinco idiomas: neerlandés, inglés, francés, alemán y español. El idioma seleccionado se recuerda entre sesiones y se puede cambiar en Preferencias. Puedes enviar una traducción totalmente nueva o mejorada basada en cualquiera de los idiomas disponibles. Ponte en contacto para recibir los textos que hay que traducir: computergeoffrey-@-zoho.com (quita los -).
+					</p>
+					<p>
+					El soporte interno de idiomas es mucho más amplio que los idiomas de la interfaz. El soporte de idiomas depende de la fuente de la lista (Lo que enlaza aquí, LinkSearch).</p>
+					<p>Se admiten los siguientes códigos de idioma:<br />
+					ab, ace, af, ak, aln, am, an, ang (parcialmente), ar, arc, arz, as, ast, avk, az, azb, ba, bar, bcc, bcl, be, be-tarask, bg, bho, bjn, bn, bpy, br, bs, bxr, ca, cdo, ce, ceb, ch (parcialmente), ckb, crh-cyrl, crh-latn, cs (601), csb, cu, cv, cy, da, de, diq, dsb, dv, el, en, eo, es, et (825), eu, ext (parcialmente), fa, fi, fo, fr, frp, fur, fy, ga, gag, gan, gan-hans (parcialmente), gan-hant (parcialmente), gd, gl, gn, got (parcialmente), gu, gv, haw, he, hi, hif-latn, hr, hsb, ht, hu, hy (1249), ia, id, ie, ig, ilo, io, is, it, ja, jv, ka, kaa, kab, kbd-cyrl, kg (parcialmente), khw (parcialmente), kiu, kk-arab, kk-cyrl, kk-latn, kl, km, kn, ko, krc, ks-arab, ks-deva, ksh, ku-latn, kv, kw, ky, la, lad, lb, lbe, lez, lfn, li, lij, lmo, lo, lt, ltg, lv, lzz, mdf, mg, mhr, min, mk, ml, mn, mr, mrj, ms, mt, mwl, myv, mzn, nah, nap, nb, nds, nds-nl, ne, new, nl, nn, nrm (parcialmente), nso, nv, oc, or, os, pa, pdc, pfl, pi, pl, pms, pnt, ps, pt, pt-br, qu, qug, rm, rmy, ro, ru, rue, rw (parcialmente), sa, sah, sc, scn, sd, sdc, se, sgs, sh, si, sk, sl, sq, sr-ec, sr-el, srn, stq, su, sv, sw, szl, ta, te, tet, tg-cyrl, th, tk, tl, tly, tpi, tr, tt-cyrl, tt-latn, tyv, tzm, udm, ug-arab, uk, ur, uz, vec, vep, vi, vls, vmf, vo, vro, wa, war, wo, xal, yi, yo, yue, za, zea, zh, zh-hans, zh-hant, zh-tw (parcialmente)
+					</p>
+					<div>Se admiten por defecto los siguientes proyectos:
+					<ul>
+						<li>Wikipedia</li>
+						<li>Wikcionario</li>
+						<li>Wikiquote</li>
+						<li>Wikilibros</li>
+						<li>Wikisource</li>
+						<li>Wikispecies</li>
+						<li>Wikinoticias</li>
+						<li>Wikiversidad</li>
+						<li>Wikiviajes</li>
+						<li>Commons</li>
+						<li>Wikidata</li>
+					</ul>
+					<p>Consulta Extras para añadir tu propio proyecto.</p>
+
+					<h2>Notas</h2>
+					<ul>
+						<li>Al copiar resultados de LinkSearch desde el navegador, el límite es de 500 elementos a la vez, salvo que cambies el parámetro &amp;limit a 5000 en la barra de direcciones.</li>
+						<li>Puedes restablecer la configuración en Preferencias -> Avanzado haciendo clic en Restablecer valores predeterminados.</li>
+						<li>La mayoría de las opciones se aplican inmediatamente.</li>
+						<li>WikiList puede verse feo en sistemas que solo usan GTK+. Para cambiarlo, sigue esta guía: <a href="https://askubuntu.com/questions/22316/how-can-i-theme-my-qt-app-to-resemble-one-written-in-gtk">Askubuntu.com - How can I theme my Qt app to resemble one written in Gtk?</a></li>
+					</ul>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<footer class="page-footer orange">
+			<div class="container">
+				<div class="row">
+					<div class="col l6 s12">
+						<h5 class="white-text">Biografía</h5>
+						<p class="grey-text text-lighten-4">Soy un desarrollador de software apasionado que vive en Melsele, Bélgica. Las donaciones ayudan a continuar los proyectos de arriba y son muy bienvenidas.</p>
+						<ul>
+							<li><a class="white-text" href="https://paypal.me/Smile4ever">Donar con PayPal</a></li>
+							<li><a class="white-text" href="https://liberapay.com/Smile4ever">Donar con Liberapay</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Enlaces rápidos</h5>
+						<ul>
+							<li><a class="white-text" href="/sitemap.xml">Mapa del sitio</a></li>
+							<li><a class="white-text" href="/es/linux/">Linux (archivo)</a></li>
+							<li><a class="white-text" href="/es/contact/">Contacto</a></li>
+						</ul>
+					</div>
+					<div class="col l3 s12">
+						<h5 class="white-text">Sigamos en contacto</h5>
+						<ul>
+							<li><a class="white-text" href="https://github.com/Smile4ever/"><img src="/img/home/github.png" alt="GitHub" />Smile4ever</a></li>
+							<li><a class="white-text" href="https://www.linkedin.com/in/geoffrey-de-belie/"><img src="/img/home/linkedin.png" alt="LinkedIn" />Geoffrey De Belie</a></li>
+							<li><a class="white-text" href="https://nl.wikipedia.org/wiki/Gebruiker:Smile4ever"><img src="/img/home/wikipedia.png" alt="Wikipedia" />Smile4ever</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					&copy; 2011-2026 Geoffrey De Belie - <a href="/es/license/">Licencia</a>
+				</div>
+			</div>
+		</footer>
+
+	</body>
+</html>

@@ -1,0 +1,14 @@
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+
+# Dropbox
+.dropbox
+.dropbox.attr
+*conflicted copy*
+
+# Local test pages
+__*.html

@@ -1,0 +1,9 @@
+To install, use Gambas 3.5.1+. For Ubuntu, you can get it here:
+
+sudo add-apt-repository ppa:nemh/gambas3
+sudo apt-get update
+sudo apt-get install gambas3
+
+The binary is being installed in /usr/bin/wikilist
+
+WikiList softly depends on Perl: its a runtime dependency.
