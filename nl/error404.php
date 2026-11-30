@@ -8,7 +8,7 @@
 		<link rel="icon" href="/favicon.ico" sizes="32x32">
 		<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 		<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-		<link rel="stylesheet" href="/css/fancy.css?v=20261129" type="text/css">
+		<link rel="stylesheet" href="/css/fancy.css?v=20261134" type="text/css">
 		<script src="/menu.js"></script>
 		<title>Pagina niet gevonden | Geoffrey De Belie</title>
 	</head>
