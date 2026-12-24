@@ -1,22 +1,15 @@
 <?php
-$lang = substr($_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '', 0, 2);
-switch ($lang){
-    case "nl":
-        header('Location: /nl/');
+// First browser language the site has, otherwise English (404.js does the same)
+$lang = "en";
+foreach (explode(",", $_SERVER["HTTP_ACCEPT_LANGUAGE"] ?? "") as $preferred) {
+    $code = strtolower(substr(trim($preferred), 0, 2));
+    if (in_array($code, ["nl", "en", "es", "af"], true)) {
+        $lang = $code;
         break;
-    case "af":
-        header('Location: /af/');
-        break;
-    case "en":
-        header('Location: /en/');
-        break;
-    case "es":
-        header('Location: /es/');
-        break;
-    default:
-        header('Location: /nl/');
-        break;
+    }
 }
+header("Vary: Accept-Language");
+header("Location: /$lang/");
 ?>
 <!DOCTYPE html>
 <html lang="nl">
