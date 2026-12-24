@@ -8,6 +8,7 @@ Live: https://itsafeature.org
 
 - `nl/`, `en/`, `es/`, `af/`: the site in Dutch, English, Spanish and Afrikaans
 - `index.php`: picks a language based on the browser
+- `404.html` and `404.js`: the error page, in the language of the address or the browser
 - `css/fancy.css`: the only stylesheet (no framework)
 - `menu.js`: mobile menu, `contact.js`: contact form via [Web3Forms](https://web3forms.com)
 - `tools/`: small tools (Bugsqueeze, Wikistats, ...)

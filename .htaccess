@@ -6,3 +6,6 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # Old URLs
 RedirectMatch 301 ^/tools/media/?$ /nl/media/
 RedirectMatch 301 ^/(nl|en|es|af)/project/?$ /$1/
+
+# Error page, shown on the address that was not found
+ErrorDocument 404 /404.html
